@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Rcaron" format="2">
+  <advance width="632"/>
+  <unicode hex="0158"/>
+  <anchor x="288" y="40" name="bottom"/>
+  <anchor x="318" y="750" name="top"/>
+  <outline>
+    <contour>
+      <point x="106" y="5" type="curve"/>
+      <point x="116" y="-4"/>
+      <point x="129" y="-11"/>
+      <point x="143" y="-11" type="curve" smooth="yes"/>
+      <point x="177" y="-11"/>
+      <point x="171" y="29"/>
+      <point x="171" y="51" type="curve" smooth="yes"/>
+      <point x="171" y="68"/>
+      <point x="170" y="85"/>
+      <point x="170" y="101" type="curve" smooth="yes"/>
+      <point x="170" y="146"/>
+      <point x="171" y="191"/>
+      <point x="171" y="235" type="curve"/>
+      <point x="241" y="217"/>
+      <point x="373" y="158"/>
+      <point x="480" y="66" type="curve" smooth="yes"/>
+      <point x="498" y="50"/>
+      <point x="525" y="19"/>
+      <point x="550" y="19" type="curve" smooth="yes"/>
+      <point x="577" y="19"/>
+      <point x="589" y="45"/>
+      <point x="589" y="69" type="curve" smooth="yes"/>
+      <point x="589" y="119"/>
+      <point x="550" y="146"/>
+      <point x="516" y="174" type="curve" smooth="yes"/>
+      <point x="468" y="214"/>
+      <point x="425" y="243"/>
+      <point x="379" y="269" type="curve"/>
+      <point x="457" y="296"/>
+      <point x="553" y="369"/>
+      <point x="581" y="447" type="curve" smooth="yes"/>
+      <point x="588" y="466"/>
+      <point x="591" y="486"/>
+      <point x="591" y="506" type="curve" smooth="yes"/>
+      <point x="591" y="553"/>
+      <point x="575" y="597"/>
+      <point x="549" y="635" type="curve" smooth="yes"/>
+      <point x="526" y="667"/>
+      <point x="496" y="694"/>
+      <point x="461" y="713" type="curve" smooth="yes"/>
+      <point x="434.51" y="727.35"/>
+      <point x="405.58" y="736.21"/>
+      <point x="375.9" y="741.28" type="curve"/>
+      <point x="418.03" y="776.75"/>
+      <point x="463.755" y="819.539"/>
+      <point x="471.79" y="829.97" type="curve" smooth="yes"/>
+      <point x="476.107" y="835.574"/>
+      <point x="477.08" y="840.36"/>
+      <point x="476.59" y="847.35" type="curve" smooth="yes"/>
+      <point x="474.92" y="871.29"/>
+      <point x="449.6" y="903.6"/>
+      <point x="423.67" y="901.79" type="curve" smooth="yes"/>
+      <point x="418.68" y="901.44"/>
+      <point x="414.717" y="899.286"/>
+      <point x="411.05" y="895.89" type="curve" smooth="yes"/>
+      <point x="371.405" y="859.174"/>
+      <point x="332.92" y="823.27"/>
+      <point x="292.19" y="789.34" type="curve"/>
+      <point x="268.2" y="802.7"/>
+      <point x="233.95" y="819.35"/>
+      <point x="221.42" y="826.5" type="curve" smooth="yes"/>
+      <point x="198.43" y="839.92"/>
+      <point x="176.896" y="858.111"/>
+      <point x="153.16" y="870.84" type="curve" smooth="yes"/>
+      <point x="148.758" y="873.201"/>
+      <point x="143.84" y="875.2"/>
+      <point x="138.85" y="874.85" type="curve" smooth="yes"/>
+      <point x="115.91" y="873.25"/>
+      <point x="107.95" y="843.62"/>
+      <point x="109.28" y="824.67" type="curve" smooth="yes"/>
+      <point x="110.19" y="811.7"/>
+      <point x="114.862" y="799.888"/>
+      <point x="122.69" y="790.52" type="curve" smooth="yes"/>
+      <point x="129.654" y="782.186"/>
+      <point x="163.66" y="760.18"/>
+      <point x="200.4" y="738.48" type="curve"/>
+      <point x="156.02" y="731.31"/>
+      <point x="111.81" y="719.7"/>
+      <point x="72" y="704" type="curve" smooth="yes"/>
+      <point x="64" y="701"/>
+      <point x="46" y="694"/>
+      <point x="40" y="689" type="curve" smooth="yes"/>
+      <point x="33" y="683"/>
+      <point x="31" y="673"/>
+      <point x="31" y="664" type="curve" smooth="yes"/>
+      <point x="31" y="640"/>
+      <point x="48" y="609"/>
+      <point x="70" y="592" type="curve"/>
+      <point x="71" y="555"/>
+      <point x="72" y="518"/>
+      <point x="72" y="481" type="curve" smooth="yes"/>
+      <point x="72" y="371"/>
+      <point x="68" y="261"/>
+      <point x="68" y="151" type="curve" smooth="yes"/>
+      <point x="68" y="98"/>
+      <point x="60" y="43"/>
+    </contour>
+    <contour>
+      <point x="174" y="362" type="curve"/>
+      <point x="171" y="437"/>
+      <point x="170" y="513"/>
+      <point x="170" y="604" type="curve"/>
+      <point x="223" y="623"/>
+      <point x="293" y="631"/>
+      <point x="348" y="631" type="curve" smooth="yes"/>
+      <point x="384" y="631"/>
+      <point x="462.414" y="623.619"/>
+      <point x="484" y="591" type="curve" smooth="yes"/>
+      <point x="507.42" y="555.609"/>
+      <point x="481" y="508"/>
+      <point x="458" y="481" type="curve" smooth="yes"/>
+      <point x="420" y="437"/>
+      <point x="367" y="401"/>
+      <point x="310" y="380" type="curve" smooth="yes"/>
+      <point x="266" y="364"/>
+      <point x="221" y="357"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>R</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>R</string>
+  <key>com.fontlab.recipe</key>
+  <string>R+caron</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>cd43ab158f62a7674bd264d352f847eb5aee1feb9f9f91086f192ffdc61c2bd03ff765ceb6aa6d60bf24b1957beaa113322ab6f8d3742bd8804139056f4b0df1</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>vstem 76 101</string>
+          <string>vstem 636 126</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
+  </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="voarmn" format="2">
+  <advance width="681"/>
+  <unicode hex="0578"/>
+  <outline>
+    <contour>
+      <point x="141.614" y="-10.5268" type="curve" smooth="yes"/>
+      <point x="160.298" y="-10.5268"/>
+      <point x="169.467" y="5.07883"/>
+      <point x="169.467" y="22.0705" type="curve" smooth="yes"/>
+      <point x="169.467" y="53.8251"/>
+      <point x="167.003" y="85.5146"/>
+      <point x="165.951" y="117.239" type="curve" smooth="yes"/>
+      <point x="163.219" y="199.642"/>
+      <point x="162.569" y="282.113"/>
+      <point x="162.569" y="364.556" type="curve" smooth="yes"/>
+      <point x="162.569" y="405.864"/>
+      <point x="161.883" y="449.931"/>
+      <point x="170.404" y="490.512" type="curve" smooth="yes"/>
+      <point x="191.985" y="593.29"/>
+      <point x="276.349" y="646.689"/>
+      <point x="377.768" y="646.689" type="curve" smooth="yes"/>
+      <point x="411.784" y="646.689"/>
+      <point x="464.624" y="639.63"/>
+      <point x="489.351" y="613.959" type="curve" smooth="yes"/>
+      <point x="515.894" y="586.402"/>
+      <point x="515.55" y="521.51"/>
+      <point x="516.52" y="484.984" type="curve" smooth="yes"/>
+      <point x="517.923" y="432.157"/>
+      <point x="518.928" y="379.325"/>
+      <point x="518.928" y="326.477" type="curve" smooth="yes"/>
+      <point x="518.928" y="273.329"/>
+      <point x="518.281" y="220.161"/>
+      <point x="516.649" y="167.037" type="curve" smooth="yes"/>
+      <point x="515.831" y="140.4"/>
+      <point x="513.883" y="113.788"/>
+      <point x="513.883" y="87.1294" type="curve" smooth="yes"/>
+      <point x="513.883" y="51.6159"/>
+      <point x="549.737" y="-0.139622"/>
+      <point x="588.093" y="-0.139622" type="curve" smooth="yes"/>
+      <point x="619.556" y="-0.139622"/>
+      <point x="616.334" y="38.274"/>
+      <point x="617.376" y="59.6241" type="curve" smooth="yes"/>
+      <point x="620.635" y="126.442"/>
+      <point x="620.991" y="247.688"/>
+      <point x="620.991" y="271.805" type="curve" smooth="yes"/>
+      <point x="620.991" y="321.247"/>
+      <point x="620.179" y="370.68"/>
+      <point x="618.93" y="420.106" type="curve" smooth="yes"/>
+      <point x="617.989" y="457.349"/>
+      <point x="617.938" y="495.073"/>
+      <point x="610.866" y="531.794" type="curve" smooth="yes"/>
+      <point x="583" y="676.482"/>
+      <point x="480.145" y="766.556"/>
+      <point x="331.412" y="766.556" type="curve" smooth="yes"/>
+      <point x="199.118" y="766.556"/>
+      <point x="98.1755" y="694.434"/>
+      <point x="70.0433" y="562.877" type="curve" smooth="yes"/>
+      <point x="59.9097" y="515.488"/>
+      <point x="60.5355" y="464.143"/>
+      <point x="60.5355" y="415.873" type="curve" smooth="yes"/>
+      <point x="60.5355" y="315.603"/>
+      <point x="62.0757" y="215.49"/>
+      <point x="65.7546" y="115.285" type="curve" smooth="yes"/>
+      <point x="67.4188" y="69.956"/>
+      <point x="70.488" y="31.9031"/>
+      <point x="105.528" y="4.39088" type="curve" smooth="yes"/>
+      <point x="115.833" y="-3.70081"/>
+      <point x="128.128" y="-10.5268"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>Ո</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>Ո</string>
+  </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Iotadieresis" format="2">
+  <advance width="392"/>
+  <unicode hex="03AA"/>
+  <anchor x="273" y="0" name="bottom"/>
+  <anchor x="242" y="790" name="top"/>
+  <outline>
+    <contour>
+      <point x="234.178" y="-9.93317" type="curve" smooth="yes"/>
+      <point x="252.863" y="-9.93317"/>
+      <point x="262.031" y="5.67245"/>
+      <point x="262.031" y="22.6642" type="curve" smooth="yes"/>
+      <point x="262.031" y="37.6526"/>
+      <point x="260.439" y="52.5888"/>
+      <point x="259.623" y="67.5417" type="curve" smooth="yes"/>
+      <point x="258.058" y="96.2323"/>
+      <point x="257.005" y="124.959"/>
+      <point x="256.011" y="153.674" type="curve" smooth="yes"/>
+      <point x="252.784" y="246.894"/>
+      <point x="251.209" y="340.171"/>
+      <point x="251.209" y="433.446" type="curve" smooth="yes"/>
+      <point x="251.209" y="488.875"/>
+      <point x="251.329" y="544.443"/>
+      <point x="253.683" y="599.83" type="curve" smooth="yes"/>
+      <point x="254.716" y="624.126"/>
+      <point x="258.031" y="648.324"/>
+      <point x="258.031" y="672.664" type="curve" smooth="yes"/>
+      <point x="258.031" y="708.18"/>
+      <point x="222.176" y="759.933"/>
+      <point x="183.822" y="759.933" type="curve" smooth="yes"/>
+      <point x="174.652" y="759.933"/>
+      <point x="168.835" y="757.029"/>
+      <point x="164.328" y="751.343" type="curve" smooth="yes"/>
+      <point x="155.844" y="740.639"/>
+      <point x="154.78" y="720.627"/>
+      <point x="153.751" y="705.416" type="curve" smooth="yes"/>
+      <point x="149.344" y="640.315"/>
+      <point x="149.146" y="515.081"/>
+      <point x="149.146" y="488.117" type="curve" smooth="yes"/>
+      <point x="149.146" y="375.812"/>
+      <point x="151.595" y="263.671"/>
+      <point x="156.034" y="151.458" type="curve" smooth="yes"/>
+      <point x="157.092" y="124.695"/>
+      <point x="155.945" y="79.1044"/>
+      <point x="163.687" y="54.8436" type="curve" smooth="yes"/>
+      <point x="172.618" y="26.8539"/>
+      <point x="202.211" y="-9.93319"/>
+    </contour>
+    <contour>
+      <point x="96.3449" y="772.3" type="curve" smooth="yes"/>
+      <point x="120.253" y="772.3"/>
+      <point x="132.151" y="782.348"/>
+      <point x="146.553" y="800.01" type="curve" smooth="yes"/>
+      <point x="160.904" y="817.608"/>
+      <point x="169.259" y="826.801"/>
+      <point x="169.259" y="850.78" type="curve" smooth="yes"/>
+      <point x="169.259" y="888.847"/>
+      <point x="136.369" y="924.7"/>
+      <point x="97.6551" y="924.7" type="curve" smooth="yes"/>
+      <point x="59.6967" y="924.7"/>
+      <point x="24.7413" y="882.798"/>
+      <point x="24.7413" y="846.22" type="curve" smooth="yes"/>
+      <point x="24.7413" y="808.153"/>
+      <point x="57.6309" y="772.3"/>
+    </contour>
+    <contour>
+      <point x="296.345" y="772.3" type="curve" smooth="yes"/>
+      <point x="320.253" y="772.3"/>
+      <point x="332.151" y="782.348"/>
+      <point x="346.553" y="800.01" type="curve" smooth="yes"/>
+      <point x="360.904" y="817.608"/>
+      <point x="369.259" y="826.801"/>
+      <point x="369.259" y="850.78" type="curve" smooth="yes"/>
+      <point x="369.259" y="888.847"/>
+      <point x="336.369" y="924.7"/>
+      <point x="297.655" y="924.7" type="curve" smooth="yes"/>
+      <point x="259.697" y="924.7"/>
+      <point x="224.741" y="882.798"/>
+      <point x="224.741" y="846.22" type="curve" smooth="yes"/>
+      <point x="224.741" y="808.153"/>
+      <point x="257.631" y="772.3"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>ï</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>ï</string>
+  <key>com.fontlab.recipe</key>
+  <string>Iota+dieresis</string>
+  </dict>
+  </lib>
+</glyph>

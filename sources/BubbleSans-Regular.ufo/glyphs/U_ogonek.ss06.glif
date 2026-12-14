@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Uogonek.ss06" format="2">
+  <advance width="683"/>
+  <anchor x="375.282" y="28.8345" name="_bottom"/>
+  <anchor x="338" y="750" name="top"/>
+  <anchor x="331" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="340.552" y="-168.045" type="curve" smooth="yes"/>
+      <point x="351.872" y="-168.045"/>
+      <point x="363.702" y="-167.585"/>
+      <point x="374.912" y="-166.005" type="curve" smooth="yes"/>
+      <point x="399.462" y="-162.535"/>
+      <point x="417.642" y="-134.855"/>
+      <point x="417.642" y="-111.175" type="curve" smooth="yes"/>
+      <point x="417.642" y="-96.0655"/>
+      <point x="409.082" y="-82.1255"/>
+      <point x="392.622" y="-82.1255" type="curve" smooth="yes"/>
+      <point x="383.052" y="-82.1255"/>
+      <point x="373.592" y="-83.9555"/>
+      <point x="364.022" y="-83.9555" type="curve" smooth="yes"/>
+      <point x="341.062" y="-83.9555"/>
+      <point x="298.722" y="-76.7755"/>
+      <point x="288.902" y="-52.6955" type="curve"/>
+      <point x="309.602" y="-43.9955"/>
+      <point x="330.932" y="-43.3955"/>
+      <point x="352.932" y="-42.1955" type="curve" smooth="yes"/>
+      <point x="373.732" y="-41.0555"/>
+      <point x="390.422" y="-22.4155"/>
+      <point x="396.332" y="-2.41547" type="curve"/>
+      <point x="427.492" y="0.264528"/>
+      <point x="459.442" y="7.25453"/>
+      <point x="486.902" y="19.9145" type="curve" smooth="yes"/>
+      <point x="620.142" y="81.3045"/>
+      <point x="622.012" y="241.265"/>
+      <point x="622.012" y="367.465" type="curve" smooth="yes"/>
+      <point x="622.012" y="456.755"/>
+      <point x="619.062" y="545.835"/>
+      <point x="616.032" y="635.065" type="curve" smooth="yes"/>
+      <point x="614.472" y="681.065"/>
+      <point x="616.002" y="715.695"/>
+      <point x="576.402" y="747.015" type="curve" smooth="yes"/>
+      <point x="566.142" y="755.135"/>
+      <point x="553.762" y="761.935"/>
+      <point x="540.312" y="761.935" type="curve" smooth="yes"/>
+      <point x="521.632" y="761.935"/>
+      <point x="512.452" y="746.335"/>
+      <point x="512.452" y="729.335" type="curve" smooth="yes"/>
+      <point x="512.452" y="698.415"/>
+      <point x="514.632" y="667.535"/>
+      <point x="515.732" y="636.625" type="curve" smooth="yes"/>
+      <point x="518.222" y="566.195"/>
+      <point x="519.942" y="495.745"/>
+      <point x="519.942" y="425.265" type="curve" smooth="yes"/>
+      <point x="519.942" y="273.175"/>
+      <point x="515.942" y="116.145"/>
+      <point x="319.802" y="116.145" type="curve" smooth="yes"/>
+      <point x="290.762" y="116.145"/>
+      <point x="261.042" y="120.485"/>
+      <point x="234.332" y="132.345" type="curve" smooth="yes"/>
+      <point x="162.362" y="164.325"/>
+      <point x="162.602" y="303.475"/>
+      <point x="162.602" y="385.815" type="curve" smooth="yes"/>
+      <point x="162.602" y="447.075"/>
+      <point x="163.682" y="508.365"/>
+      <point x="165.802" y="569.595" type="curve" smooth="yes"/>
+      <point x="166.862" y="599.985"/>
+      <point x="170.172" y="636.035"/>
+      <point x="169.272" y="660.745" type="curve" smooth="yes"/>
+      <point x="167.992" y="696.245"/>
+      <point x="133.422" y="748.025"/>
+      <point x="95.0617" y="748.025" type="curve" smooth="yes"/>
+      <point x="68.4117" y="748.025"/>
+      <point x="66.3917" y="704.865"/>
+      <point x="65.3117" y="683.115" type="curve" smooth="yes"/>
+      <point x="61.0317" y="596.855"/>
+      <point x="60.3817" y="424.715"/>
+      <point x="60.3817" y="388.145" type="curve" smooth="yes"/>
+      <point x="60.3817" y="339.305"/>
+      <point x="60.1417" y="287.785"/>
+      <point x="70.7517" y="239.895" type="curve" smooth="yes"/>
+      <point x="93.8169" y="135.727"/>
+      <point x="161.323" y="49.5059"/>
+      <point x="262.412" y="13.6645" type="curve"/>
+      <point x="234.902" y="-4.74547"/>
+      <point x="215.892" y="-32.8055"/>
+      <point x="215.892" y="-70.6855" type="curve" smooth="yes"/>
+      <point x="215.892" y="-138.495"/>
+      <point x="281.302" y="-168.045"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>U.ss06</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>U.ss06</string>
+  <key>com.fontlab.recipe</key>
+  <string>U+>ogonek</string>
+  </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,7 @@
+# This is the official list of people who have contributed to the Bubble Sans
+# project. It is distinct from AUTHORS.txt, which lists copyright holders.
+#
+# Names should be added to this file as:
+# Name <email address>
+
+Abay Emes (QR Type), designer

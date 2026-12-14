@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Aogonek" format="2">
+  <advance width="641"/>
+  <unicode hex="0104"/>
+  <anchor x="340" y="750" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="ogonek" xOffset="360" yOffset="40"/>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>A</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>A</string>
+  <key>com.fontlab.recipe</key>
+  <string>A+>ogonek</string>
+  </dict>
+  </lib>
+</glyph>

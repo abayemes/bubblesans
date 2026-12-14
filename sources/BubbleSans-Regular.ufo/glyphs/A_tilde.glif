@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Atilde" format="2">
+  <advance width="641"/>
+  <unicode hex="00C3"/>
+  <anchor x="560" y="40" name="bottom"/>
+  <outline>
+    <component base="A"/>
+    <component base="tilde" xOffset="106" yOffset="140"/>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>A</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>A</string>
+  <key>com.fontlab.recipe</key>
+  <string>A+~tilde.case</string>
+  </dict>
+  </lib>
+</glyph>

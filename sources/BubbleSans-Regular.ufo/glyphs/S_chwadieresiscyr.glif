@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Schwadieresiscyr" format="2">
+  <advance width="698"/>
+  <unicode hex="04DA"/>
+  <anchor x="327" y="0" name="bottom"/>
+  <outline>
+    <component base="Schwacyr"/>
+    <component base="dieresis" xOffset="96" yOffset="10"/>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>Ә</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>Ә</string>
+  <key>com.fontlab.recipe</key>
+  <string>uni04D8+dieresis</string>
+  </dict>
+  </lib>
+</glyph>

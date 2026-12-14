@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ij" format="2">
+  <advance width="865"/>
+  <unicode hex="0133"/>
+  <anchor x="629" y="750" name="top"/>
+  <anchor x="559" y="0" name="bottom"/>
+  <outline>
+    <component base="i"/>
+    <component base="J" xOffset="262"/>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>i</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>J</string>
+  <key>com.fontlab.recipe</key>
+  <string>i_J</string>
+  </dict>
+  </lib>
+</glyph>

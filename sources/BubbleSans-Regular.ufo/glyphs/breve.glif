@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="breve" format="2">
+  <advance width="442"/>
+  <unicode hex="02D8"/>
+  <anchor x="235" y="780" name="_top"/>
+  <outline>
+    <contour>
+      <point x="211.668" y="760.753" type="curve" smooth="yes"/>
+      <point x="280.034" y="760.753"/>
+      <point x="327.492" y="775.463"/>
+      <point x="378.774" y="821.771" type="curve" smooth="yes"/>
+      <point x="392.763" y="834.403"/>
+      <point x="401.523" y="844.108"/>
+      <point x="401.523" y="864" type="curve" smooth="yes"/>
+      <point x="401.523" y="879.214"/>
+      <point x="393.277" y="901.89"/>
+      <point x="375" y="901.89" type="curve" smooth="yes"/>
+      <point x="363.632" y="901.89"/>
+      <point x="343.675" y="883.468"/>
+      <point x="333.464" y="877.213" type="curve" smooth="yes"/>
+      <point x="323.447" y="871.077"/>
+      <point x="312.636" y="865.942"/>
+      <point x="301.58" y="861.988" type="curve" smooth="yes"/>
+      <point x="272.886" y="851.725"/>
+      <point x="241.959" y="848.922"/>
+      <point x="211.668" y="848.922" type="curve" smooth="yes"/>
+      <point x="161.735" y="848.922"/>
+      <point x="121.393" y="862.586"/>
+      <point x="81.2508" y="891.956" type="curve" smooth="yes"/>
+      <point x="76.6981" y="895.287"/>
+      <point x="72.9143" y="897.89"/>
+      <point x="67" y="897.89" type="curve" smooth="yes"/>
+      <point x="48.7232" y="897.89"/>
+      <point x="40.477" y="875.214"/>
+      <point x="40.477" y="860" type="curve" smooth="yes"/>
+      <point x="40.477" y="841.248"/>
+      <point x="48.419" y="831.166"/>
+      <point x="61.6625" y="819.051" type="curve" smooth="yes"/>
+      <point x="103.262" y="780.995"/>
+      <point x="155.292" y="760.753"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>7dce3dd8e54af46977df7a9e888bd9a202b98d76918a5d3c2cd4c03381f922bf9add9b9bf69ecbe1a85f47ff929f6b7f3aa76dd08cc9dac791efc680e27476d2</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>vstem -44 118</string>
+          <string>vstem 409 100</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
+  </dict>
+  </lib>
+</glyph>

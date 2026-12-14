@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Lcommaaccent" format="2">
+  <advance width="598"/>
+  <unicode hex="013B"/>
+  <anchor x="174" y="750" name="top"/>
+  <anchor x="284" y="450" name="right"/>
+  <outline>
+    <component base="L"/>
+    <component base="commaaccentcomb" xOffset="188"/>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>L</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>L</string>
+  <key>com.fontlab.recipe</key>
+  <string>L+commaaccent</string>
+  </dict>
+  </lib>
+</glyph>

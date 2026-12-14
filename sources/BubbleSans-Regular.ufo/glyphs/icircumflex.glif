@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="icircumflex" format="2">
+  <advance width="382"/>
+  <unicode hex="00EE"/>
+  <anchor x="232" y="790" name="top"/>
+  <anchor x="202" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="64.4634" y="726.99" type="curve" smooth="yes"/>
+      <point x="69.4604" y="727.165"/>
+      <point x="72.4237" y="728.269"/>
+      <point x="76.3165" y="731.407" type="curve" smooth="yes"/>
+      <point x="87.0306" y="739.786"/>
+      <point x="96.6058" y="752.127"/>
+      <point x="107.25" y="762.505" type="curve" smooth="yes"/>
+      <point x="134.361" y="788.467"/>
+      <point x="160.472" y="814.394"/>
+      <point x="188.651" y="838.392" type="curve"/>
+      <point x="231.882" y="803.88"/>
+      <point x="311.208" y="738.609"/>
+      <point x="315.276" y="736.749" type="curve"/>
+      <point x="319.378" y="733.891"/>
+      <point x="324.41" y="733.066"/>
+      <point x="329.407" y="733.24" type="curve"/>
+      <point x="352.358" y="735.042"/>
+      <point x="361.409" y="762.375"/>
+      <point x="360.746" y="781.363" type="curve" smooth="yes"/>
+      <point x="360.328" y="793.356"/>
+      <point x="356.911" y="805.244"/>
+      <point x="350.565" y="815.029" type="curve"/>
+      <point x="346.358" y="820.885"/>
+      <point x="281.512" y="872.654"/>
+      <point x="237.247" y="908.131" type="curve" smooth="yes"/>
+      <point x="217.7" y="923.458"/>
+      <point x="201.152" y="938.89"/>
+      <point x="182.198" y="937.227" type="curve" smooth="yes"/>
+      <point x="166.243" y="935.669"/>
+      <point x="118.599" y="895.982"/>
+      <point x="105.99" y="884.535" type="curve" smooth="yes"/>
+      <point x="92.4178" y="872.054"/>
+      <point x="21.626" y="807.544"/>
+      <point x="16.9432" y="798.375" type="curve"/>
+      <point x="14.1195" y="793.273"/>
+      <point x="13.2597" y="789.241"/>
+      <point x="13.4691" y="783.245" type="curve" smooth="yes"/>
+      <point x="14.3067" y="759.259"/>
+      <point x="39.4786" y="726.118"/>
+    </contour>
+    <contour>
+      <point x="224.178" y="-9.93317" type="curve" smooth="yes"/>
+      <point x="242.863" y="-9.93317"/>
+      <point x="252.031" y="5.67245"/>
+      <point x="252.031" y="22.6642" type="curve" smooth="yes"/>
+      <point x="252.031" y="37.6526"/>
+      <point x="250.439" y="52.5888"/>
+      <point x="249.623" y="67.5417" type="curve" smooth="yes"/>
+      <point x="248.058" y="96.2323"/>
+      <point x="247.005" y="124.959"/>
+      <point x="246.011" y="153.674" type="curve" smooth="yes"/>
+      <point x="242.784" y="246.894"/>
+      <point x="241.209" y="340.171"/>
+      <point x="241.209" y="433.446" type="curve" smooth="yes"/>
+      <point x="241.209" y="488.875"/>
+      <point x="241.329" y="544.443"/>
+      <point x="243.683" y="599.83" type="curve" smooth="yes"/>
+      <point x="244.716" y="624.126"/>
+      <point x="248.031" y="648.324"/>
+      <point x="248.031" y="672.664" type="curve" smooth="yes"/>
+      <point x="248.031" y="708.18"/>
+      <point x="212.176" y="759.933"/>
+      <point x="173.822" y="759.933" type="curve" smooth="yes"/>
+      <point x="164.652" y="759.933"/>
+      <point x="158.835" y="757.029"/>
+      <point x="154.328" y="751.343" type="curve" smooth="yes"/>
+      <point x="145.844" y="740.639"/>
+      <point x="144.78" y="720.627"/>
+      <point x="143.751" y="705.416" type="curve" smooth="yes"/>
+      <point x="139.344" y="640.315"/>
+      <point x="139.146" y="515.081"/>
+      <point x="139.146" y="488.117" type="curve" smooth="yes"/>
+      <point x="139.146" y="375.812"/>
+      <point x="141.595" y="263.671"/>
+      <point x="146.034" y="151.458" type="curve" smooth="yes"/>
+      <point x="147.092" y="124.695"/>
+      <point x="145.945" y="79.1044"/>
+      <point x="153.687" y="54.8436" type="curve" smooth="yes"/>
+      <point x="162.618" y="26.8539"/>
+      <point x="192.211" y="-9.93319"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.recipe</key>
+  <string>dotlessi+circumflex</string>
+  </dict>
+  </lib>
+</glyph>

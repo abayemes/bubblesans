@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="tonos" format="2">
+  <advance width="267"/>
+  <unicode hex="0384"/>
+  <anchor x="142" y="750" name="_top"/>
+  <outline>
+    <contour>
+      <point x="81.1014" y="711.667" type="curve" smooth="yes"/>
+      <point x="100.848" y="711.667"/>
+      <point x="119.367" y="729.154"/>
+      <point x="128.027" y="745.717" type="curve" smooth="yes"/>
+      <point x="131.586" y="752.524"/>
+      <point x="133.794" y="759.9"/>
+      <point x="136.888" y="766.911" type="curve" smooth="yes"/>
+      <point x="146.616" y="788.958"/>
+      <point x="159.664" y="810.419"/>
+      <point x="174.677" y="829.255" type="curve" smooth="yes"/>
+      <point x="195.54" y="855.43"/>
+      <point x="216.749" y="871.133"/>
+      <point x="216.749" y="907.874" type="curve" smooth="yes"/>
+      <point x="216.749" y="929.713"/>
+      <point x="204.379" y="949.831"/>
+      <point x="180.62" y="949.831" type="curve" smooth="yes"/>
+      <point x="166.729" y="949.831"/>
+      <point x="153.801" y="942.551"/>
+      <point x="143.696" y="933.526" type="curve" smooth="yes"/>
+      <point x="111.213" y="904.515"/>
+      <point x="50.6806" y="790.304"/>
+      <point x="50.6806" y="746.994" type="curve" smooth="yes"/>
+      <point x="50.6806" y="728.61"/>
+      <point x="61.0923" y="711.667"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.recipe</key>
+  <string>acute%</string>
+  </dict>
+  </lib>
+</glyph>

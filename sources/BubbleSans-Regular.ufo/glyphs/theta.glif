@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="theta" format="2">
+  <advance width="807"/>
+  <unicode hex="03B8"/>
+  <anchor x="430" y="750" name="top"/>
+  <anchor x="390" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="368" y="-18" type="curve" smooth="yes"/>
+      <point x="416" y="-18"/>
+      <point x="468" y="-8"/>
+      <point x="513" y="9" type="curve" smooth="yes"/>
+      <point x="682" y="70"/>
+      <point x="772" y="213"/>
+      <point x="772" y="390" type="curve" smooth="yes"/>
+      <point x="772" y="586"/>
+      <point x="629" y="751"/>
+      <point x="428" y="751" type="curve" smooth="yes"/>
+      <point x="386" y="751"/>
+      <point x="345" y="741"/>
+      <point x="306" y="726" type="curve" smooth="yes"/>
+      <point x="153" y="668"/>
+      <point x="35" y="519"/>
+      <point x="35" y="352" type="curve" smooth="yes"/>
+      <point x="35" y="167"/>
+      <point x="171" y="-18"/>
+    </contour>
+    <contour>
+      <point x="323" y="97" type="curve" smooth="yes"/>
+      <point x="202" y="97"/>
+      <point x="133" y="183"/>
+      <point x="133" y="300" type="curve" smooth="yes"/>
+      <point x="133" y="469"/>
+      <point x="306" y="635"/>
+      <point x="472" y="635" type="curve" smooth="yes"/>
+      <point x="506" y="635"/>
+      <point x="541" y="629"/>
+      <point x="572" y="616" type="curve" smooth="yes"/>
+      <point x="648" y="582"/>
+      <point x="674" y="522"/>
+      <point x="674" y="443" type="curve" smooth="yes"/>
+      <point x="674" y="289"/>
+      <point x="590" y="170"/>
+      <point x="445" y="119" type="curve" smooth="yes"/>
+      <point x="407" y="106"/>
+      <point x="364" y="97"/>
+    </contour>
+    <contour>
+      <point x="266.178" y="290.067" type="curve" smooth="yes"/>
+      <point x="281.237" y="290.067"/>
+      <point x="296.065" y="293.952"/>
+      <point x="310.889" y="296.102" type="curve" smooth="yes"/>
+      <point x="340.173" y="300.349"/>
+      <point x="369.701" y="303.653"/>
+      <point x="399.116" y="306.863" type="curve" smooth="yes"/>
+      <point x="421.54" y="309.309"/>
+      <point x="596.244" y="323.457"/>
+      <point x="599.156" y="325.208" type="curve" smooth="yes"/>
+      <point x="611.488" y="332.625"/>
+      <point x="616.031" y="341.115"/>
+      <point x="616.031" y="355.664" type="curve" smooth="yes"/>
+      <point x="616.031" y="391.182"/>
+      <point x="580.174" y="442.933"/>
+      <point x="541.822" y="442.933" type="curve" smooth="yes"/>
+      <point x="505.822" y="442.933"/>
+      <point x="220.871" y="416.042"/>
+      <point x="207.223" y="407.045" type="curve" smooth="yes"/>
+      <point x="196.1" y="399.713"/>
+      <point x="191.969" y="390.608"/>
+      <point x="191.969" y="377.336" type="curve" smooth="yes"/>
+      <point x="191.969" y="341.818"/>
+      <point x="227.826" y="290.067"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>Θ</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>Θ</string>
+  <key>com.fontlab.recipe</key>
+  <string>zero+macron%</string>
+  </dict>
+  </lib>
+</glyph>

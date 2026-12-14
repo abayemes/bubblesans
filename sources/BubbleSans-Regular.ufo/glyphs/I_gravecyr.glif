@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Igravecyr" format="2">
+  <advance width="627"/>
+  <unicode hex="040D"/>
+  <outline>
+    <component base="Icyr"/>
+    <component base="grave" xOffset="63" yOffset="-50"/>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>И</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>И</string>
+  <key>com.fontlab.recipe</key>
+  <string>afii10026+grave</string>
+  </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="ugrave" format="2">
+  <advance width="665"/>
+  <unicode hex="00F9"/>
+  <anchor x="331" y="0" name="bottom"/>
+  <anchor x="341" y="750" name="top"/>
+  <outline>
+    <contour>
+      <point x="244" y="1" type="curve" smooth="yes"/>
+      <point x="323" y="1"/>
+      <point x="434" y="36"/>
+      <point x="515" y="73" type="curve"/>
+      <point x="520" y="41"/>
+      <point x="552" y="-2"/>
+      <point x="587" y="-2" type="curve" smooth="yes"/>
+      <point x="606" y="-2"/>
+      <point x="615" y="14"/>
+      <point x="615" y="31" type="curve" smooth="yes"/>
+      <point x="615" y="56"/>
+      <point x="612" y="81"/>
+      <point x="611" y="106" type="curve" smooth="yes"/>
+      <point x="609" y="156"/>
+      <point x="607" y="206"/>
+      <point x="606" y="256" type="curve" smooth="yes"/>
+      <point x="604" y="361"/>
+      <point x="603" y="466"/>
+      <point x="603" y="571" type="curve" smooth="yes"/>
+      <point x="603" y="594"/>
+      <point x="604" y="676"/>
+      <point x="598" y="695" type="curve" smooth="yes"/>
+      <point x="589" y="724"/>
+      <point x="560" y="762"/>
+      <point x="527" y="762" type="curve" smooth="yes"/>
+      <point x="508" y="762"/>
+      <point x="499" y="746"/>
+      <point x="499" y="729" type="curve" smooth="yes"/>
+      <point x="499" y="561"/>
+      <point x="501" y="392"/>
+      <point x="506" y="221" type="curve"/>
+      <point x="436" y="177"/>
+      <point x="244" y="103"/>
+      <point x="176" y="123" type="curve"/>
+      <point x="163" y="158"/>
+      <point x="162" y="216"/>
+      <point x="162" y="254" type="curve" smooth="yes"/>
+      <point x="162" y="371"/>
+      <point x="175" y="488"/>
+      <point x="185" y="604" type="curve" smooth="yes"/>
+      <point x="186" y="617"/>
+      <point x="188" y="630"/>
+      <point x="188" y="644" type="curve" smooth="yes"/>
+      <point x="188" y="679"/>
+      <point x="152" y="731"/>
+      <point x="114" y="731" type="curve" smooth="yes"/>
+      <point x="102" y="731"/>
+      <point x="94" y="725"/>
+      <point x="89" y="715" type="curve"/>
+      <point x="84" y="704"/>
+      <point x="82" y="655"/>
+      <point x="81" y="639" type="curve"/>
+      <point x="71" y="529"/>
+      <point x="60" y="419"/>
+      <point x="60" y="309" type="curve" smooth="yes"/>
+      <point x="60" y="221"/>
+      <point x="65" y="118"/>
+      <point x="128" y="50" type="curve" smooth="yes"/>
+      <point x="160" y="14"/>
+      <point x="196" y="1"/>
+    </contour>
+    <contour>
+      <point x="406.849" y="780.253" type="curve" smooth="yes"/>
+      <point x="423.459" y="780.253"/>
+      <point x="430.489" y="796.787"/>
+      <point x="430.489" y="811.121" type="curve" smooth="yes"/>
+      <point x="430.489" y="826.71"/>
+      <point x="423.347" y="842.349"/>
+      <point x="411.431" y="852.396" type="curve" smooth="yes"/>
+      <point x="404.793" y="857.994"/>
+      <point x="212.291" y="936.273"/>
+      <point x="189.571" y="944.023" type="curve" smooth="yes"/>
+      <point x="185.791" y="945.312"/>
+      <point x="181.999" y="946.11"/>
+      <point x="177.987" y="946.11" type="curve" smooth="yes"/>
+      <point x="153.586" y="946.11"/>
+      <point x="143.425" y="922.064"/>
+      <point x="143.425" y="900.981" type="curve" smooth="yes"/>
+      <point x="143.425" y="875.078"/>
+      <point x="158.323" y="844.754"/>
+      <point x="182.553" y="833.536" type="curve" smooth="yes"/>
+      <point x="197.564" y="826.586"/>
+      <point x="214.902" y="825.026"/>
+      <point x="230.865" y="821.201" type="curve"/>
+      <point x="256" y="814"/>
+      <point x="281" y="809"/>
+      <point x="305.816" y="803.241" type="curve" smooth="yes"/>
+      <point x="328.962" y="797.695"/>
+      <point x="386.937" y="780.253"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>Ù</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>Ù</string>
+  <key>com.fontlab.recipe</key>
+  <string>u+grave</string>
+  </dict>
+  </lib>
+</glyph>

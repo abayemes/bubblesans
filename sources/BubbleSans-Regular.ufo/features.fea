@@ -1,0 +1,2624 @@
+#> classes
+#/> otclasses
+@ordn = [zero one two three four five six seven eight nine];
+#/< otclasses
+
+#/> kernclasses
+@A = [A Aacute Abreve Abrevecyr Acircumflex Acyr Adieresis Adieresiscyr Agrave Alpha Amacron Aogonek Aring Atilde a aacute abreve abrevecyr acircumflex acyr adieresis adieresiscyr agrave alpha amacron aogonek aring atilde];
+@B = [B Beta Vecyr b beta vecyr];
+@C = [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent Escyr Estailcyr Eukrcyr c cacute ccaron ccedilla ccircumflex cdotaccent escyr estailcyr eukrcyr];
+@D = [D Dcaron d dcaron];
+@E = [E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eogonek Epsilon Iebrevecyr Iecyr Iegravecyr Iocyr e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek epsilon iebrevecyr iecyr iegravecyr iocyr];
+@F = [F f];
+@G = [G Gbreve Gcircumflex Gcommaaccent Gdotaccent Sjekomicyr g gbreve gcircumflex gcommaaccent gdotaccent sjekomicyr];
+@H = [Encyr Eng Enhookcyr Eta H Hcircumflex Icyr Idieresiscyr Igravecyr Imacroncyr Ishortcyr N Nacute Ncaron Ncommaaccent Ntilde Nu Pecyr Pi encyr eng enhookcyr eta h hcircumflex icyr idieresiscyr igravecyr imacroncyr ishortcyr n nacute ncaron ncommaaccent ntilde nu pecyr pi];
+@I = [I I.ss02 Iacute Ibreve Icircumflex Idieresis Idotaccent Idotaccent.ss02 Igrave Imacron Iogonek Itilde];
+@i = [Iota Iukrcyr Palochkacyr dotlessi dotlessi.ss02 i i.ss02 iota iukrcyr palochkacyr];
+@J = [J Jcircumflex dotlessj j jcircumflex];
+@K = [K Kaaleutcyr Kacyr Kappa Kaverticalstrokecyr Kcommaaccent Kjecyr k kaaleutcyr kacyr kappa kaverticalstrokecyr kcommaaccent kgreenlandic kjecyr];
+@L = [L Lacute Lcaron Lcommaaccent Ldot l lacute lcaron lcommaaccent ldot];
+@M = [Emcyr M Mu emcyr m mu];
+@O = [O Oacute Obarcyr Obardieresiscyr Obreve Ocircumflex Ocyr Odieresis Odieresiscyr Ograve Oharmn Ohungarumlaut Omacron Omicron Omicrontonos Oslash Otilde Theta o oacute obarcyr obardieresiscyr obreve ocircumflex ocyr odieresis odieresiscyr ograve oharmn ohungarumlaut omacron omicron omicrontonos oslash otilde theta];
+@P = [Ercyr Ertickcyr P Rho ercyr ertickcyr p rho];
+@Q = [Q Qacyr q qacyr];
+@R = [R Racute Rcaron Rcommaaccent r racute rcaron rcommaaccent];
+@S = [Dzecyr S Sacute Scaron Scedilla Scircumflex Scommaaccent Tiwnarmn dzecyr s sacute scaron scedilla scircumflex scommaaccent tiwnarmn];
+@T = [T Tau Tcaron Tcedilla Tcommaaccent Tecyr Tetailcyr t tau tcaron tcedilla tcommaaccent tecyr tetailcyr];
+@U = [U Uacute Ubreve Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring Utilde u uacute ubreve ucircumflex udieresis ugrave uhungarumlaut umacron uogonek uring utilde];
+@V = [V u10C1F v];
+@W = [W Wacute Wcircumflex Wdieresis Wecyr Wgrave w wacute wcircumflex wdieresis wecyr wgrave];
+@X = [Chi Hacyr X chi hacyr u10C13 x];
+@Y = [Uacutedblcyr Ucyr Udieresiscyr Umacroncyr Upsilon Upsilondieresis Ushortcyr Y Yacute Ycircumflex Ydieresis Ygrave uacutedblcyr ucyr udieresiscyr umacroncyr upsilon upsilondieresis upsilondieresistonos ushortcyr y yacute ycircumflex ydieresis ygrave];
+@Z = [Z Zacute Zcaron Zdotaccent Zeta Zstroke z zacute zcaron zdotaccent zeta zstroke];
+@Becyr = [Becyr becyr];
+@Gecyr = [Gamma Gecyr Getailcyr Geupcyr Gjecyr gamma gecyr getailcyr geupcyr gjecyr];
+@Decyr = [Decyr decyr];
+@Zhecyr = [Zhebrevecyr Zhecyr Zhedieresiscyr zhebrevecyr zhecyr zhedieresiscyr];
+@Zecyr = [Zecyr Zedieresiscyr Zetailcyr zecyr zedieresiscyr zetailcyr];
+@Elcyr = [Elcyr Lambda elcyr lambda];
+@Efcyr = [Efcyr Phi Piwrarmn efcyr phi piwrarmn];
+@Tsecyr = [Ensharptailcyr Entailcyr Ndescender Petailcyr Tsecyr ensharptailcyr entailcyr ndescender petailcyr tsecyr];
+@Checyr = [Checyr Chedieresiscyr Chekhakascyr Chevertcyr checyr chedieresiscyr chekhakascyr chevertcyr];
+@Shacyr = [Shacyr shacyr];
+@Shchacyr = [Shchacyr shchacyr];
+@Hardcyr = [Hardcyr hardcyr];
+@Ylongcyr = [Ylongcyr Ylongdieresiscyr ylongcyr ylongdieresiscyr];
+@Softcyr = [Softcyr softcyr];
+@Ereversedcyr = [Ereversedcyr Ereverseddieresiscyr ereversedcyr ereverseddieresiscyr];
+@Yucyr = [Yucyr yucyr];
+@Yacyr = [Yacyr yacyr];
+@Schwa = [Schwa Schwacyr Schwadieresiscyr schwa schwacyr schwadieresiscyr];
+@Gestrokecyr = [Gestrokecyr gestrokecyr];
+@Ustraightcyr = [Upsilon.ss05 Upsilondieresis.ss05 Ustraightcyr Y.ss05 Yacute.ss05 Ycircumflex.ss05 Ydieresis.ss05 Ygrave.ss05 upsilon.ss05 upsilondieresis.ss05 upsilondieresistonos.ss05 ustraightcyr y.ss05 yacute.ss05 ycircumflex.ss05 ydieresis.ss05 ygrave.ss05];
+@Katailcyr = [Katailcyr katailcyr];
+@Shhacyr = [Shhacyr shhacyr];
+@Hbar = [Hbar hbar];
+@Ljecyr = [Ljecyr ljecyr];
+@Njecyr = [Njecyr njecyr];
+@Enmiddlehookcyr = [Enmiddlehookcyr enmiddlehookcyr];
+@Elmiddlehookcyr = [Elmiddlehookcyr elmiddlehookcyr];
+@Elsharptailcyr = [Elhookcyr Elsharptailcyr elhookcyr elsharptailcyr];
+@Ishortsharptailcyr = [Ishortsharptailcyr ishortsharptailcyr];
+@Njekomicyr = [Njekomicyr njekomicyr];
+@Ljekomicyr = [Ljekomicyr ljekomicyr];
+@AE = [AE Aiecyr ae aiecyr];
+@OE = [OE oe];
+@Gehookcyr = [Gehookcyr gehookcyr];
+@Djecyr = [Djecyr djecyr];
+@Tshecyr = [Tshecyr tshecyr];
+@Oi = [Oi oi];
+@Reversedzecyr = [Reversedzecyr reversedzecyr];
+@Elcyr.ss01 = [Elcyr.ss01 elcyr.ss01];
+@Decyr.ss01 = [Decyr.ss01 decyr.ss01];
+@Cheabkhcyr = [Cheabkhcyr Cheabkhtailcyr cheabkhcyr cheabkhtailcyr];
+@Dekomicyr = [Dekomicyr dekomicyr];
+@Djekomicyr = [Djekomicyr djekomicyr];
+@Emsharptailcyr = [Emsharptailcyr emsharptailcyr];
+@Kahookcyr = [Kahookcyr kahookcyr];
+@Kastrokecyr = [Kastrokecyr kastrokecyr];
+@Xatailcyr = [Xatailcyr xatailcyr];
+@Kabashkcyr = [Kabashkcyr kabashkcyr];
+@Zhetailcyr = [Zhetailcyr zhetailcyr];
+@Zjekomicyr = [Zjekomicyr zjekomicyr];
+@Dzjekomicyr = [Dzjekomicyr dzjekomicyr];
+@Tbar = [Tbar tbar];
+@Enhookleftcyr = [Enhookleftcyr enhookleftcyr];
+@Lslash = [Lslash lslash];
+@Tjekomicyr = [Tjekomicyr tjekomicyr];
+@Lhacyr = [Lhacyr lhacyr];
+@Dzzhecyr = [Dzzhecyr dzzhecyr];
+@Engecyr = [Engecyr engecyr];
+@Dchecyr = [Dchecyr dchecyr];
+@Rhacyr = [Rhacyr rhacyr];
+@Dzeabkhcyr = [Dzeabkhcyr dzeabkhcyr];
+@Shhatailcyr = [Shhatailcyr shhatailcyr];
+@Eltailcyr = [Eltailcyr eltailcyr];
+@Yaecyr = [Yaecyr yaecyr];
+@Haabkhcyr = [Haabkhcyr haabkhcyr];
+@Pehookcyr = [Pehookcyr pehookcyr];
+@Chetailcyr = [Chetailcyr chetailcyr];
+@Tetsecyr = [Tetsecyr tetsecyr];
+@Semisoftcyr = [Semisoftcyr semisoftcyr];
+@Dzhecyr = [Dzhecyr dzhecyr];
+@Jecyr = [Jecyr jecyr];
+@Delta = [Delta delta increment];
+@Thorn = [Thorn thorn];
+@eth = [Dcroat Eth dcroat eth];
+@Yukrcyr = [Iotadieresis Yukrcyr idieresis iotadieresis iotadieresistonos yukrcyr];
+@E.ss03 = [E.ss03 Eacute.ss03 Ebreve.ss03 Ecaron.ss03 Ecircumflex.ss03 Edieresis.ss03 Edotaccent.ss03 Egrave.ss03 Emacron.ss03 Eogonek.ss03 Epsilon.ss03 Iebrevecyr.ss03 Iecyr.ss03 Iegravecyr.ss03 Iocyr.ss03 e.ss03 eacute.ss03 ebreve.ss03 ecaron.ss03 ecircumflex.ss03 edieresis.ss03 edotaccent.ss03 egrave.ss03 emacron.ss03 eogonek.ss03 epsilon.ss03 iebrevecyr.ss03 iecyr.ss03 iegravecyr.ss03 iocyr.ss03];
+@Upsilontonos.ss05 = [Upsilontonos.ss05 upsilontonos.ss05];
+@Epsilontonos.ss03 = [Epsilontonos Epsilontonos.ss03 epsilontonos epsilontonos.ss03];
+@Y.ss04 = [Uacutedblcyr.ss04 Ucyr.ss04 Umacroncyr.ss04 Ushortcyr.ss04 Y.ss04 Yacute.ss04 Ycircumflex.ss04 Ydieresis.ss04 Ygrave.ss04 uacutedblcyr.ss04 ucyr.ss04 umacroncyr.ss04 ushortcyr.ss04 y.ss04 yacute.ss04 ycircumflex.ss04 ydieresis.ss04 ygrave.ss04];
+@Omega = [Omega omega];
+@Etatonos = [Etatonos etatonos];
+@Iotatonos = [Iotatonos iotatonos];
+@Upsilontonos = [Upsilontonos upsilontonos];
+@Xi = [Xi xi];
+@Sigma = [Sigma sigma sigmafinal];
+@Psi = [Psi psi];
+@bitikcircle = [u10C17 u10C26 u10C27];
+@bitikV = [u10C10 u10C32_zerowidthjoiner_u10C03];
+@Aybarmn = [Aybarmn aybarmn];
+@Benarmn = [Benarmn benarmn];
+@Gimarmn = [Gimarmn gimarmn];
+@Daarmn = [Daarmn daarmn];
+@Echarmn = [Echarmn echarmn];
+@Zaarmn = [Zaarmn zaarmn];
+@Eharmn = [Eharmn eharmn];
+@Etarmn = [Etarmn etarmn];
+@Toarmn = [Toarmn toarmn];
+@Zhearmn = [Zhearmn zhearmn];
+@Iniarmn = [Iniarmn iniarmn];
+@Liwnarmn = [Liwnarmn liwnarmn];
+@Xeharmn = [Xeharmn xeharmn];
+@Caarmn = [Caarmn caarmn];
+@Kenarmn = [Kenarmn kenarmn];
+@Hoarmn = [Hoarmn hoarmn];
+@Jaarmn = [Jaarmn jaarmn];
+@Ghadarmn = [Ghadarmn ghadarmn];
+@Cheharmn = [Cheharmn cheharmn];
+@Menarmn = [Menarmn menarmn];
+@Yiarmn = [Yiarmn yiarmn];
+@Nowarmn = [Nowarmn nowarmn];
+@Shaarmn = [Shaarmn shaarmn];
+@Voarmn = [Voarmn voarmn];
+@Chaarmn = [Chaarmn chaarmn];
+@Peharmn = [Peharmn peharmn];
+@Jheharmn = [Jheharmn jheharmn];
+@Raarmn = [Raarmn raarmn];
+@Vewarmn = [Vewarmn vewarmn];
+@Reharmn = [Reharmn reharmn];
+@Coarmn = [Coarmn coarmn];
+@Keharmn = [Keharmn keharmn];
+@Feharmn = [Feharmn feharmn];
+@U.ss06 = [Seharmn U.ss06 Uacute.ss06 Ubreve.ss06 Ucircumflex.ss06 Udieresis.ss06 Ugrave.ss06 Uhungarumlaut.ss06 Umacron.ss06 Uogonek.ss06 Uring.ss06 Utilde.ss06 seharmn u.ss06 uacute.ss06 ubreve.ss06 ucircumflex.ss06 udieresis.ss06 ugrave.ss06 uhungarumlaut.ss06 umacron.ss06 uogonek.ss06 uring.ss06 utilde.ss06];
+@Yiwnarmn = [Yiwnarmn yiwnarmn];
+@Yiwnarmn.ss09 = [Yiwnarmn.ss09 yiwnarmn.ss09];
+@Zaarmn.ss10 = [Zaarmn.ss10 zaarmn.ss10];
+@Jaarmn.ss10 = [Jaarmn.ss10 jaarmn.ss10];
+@Cheharmn.ss10 = [Cheharmn.ss10 cheharmn.ss10];
+@Jheharmn.ss10 = [Jheharmn.ss10 jheharmn.ss10];
+@Alphatonos = [Alphatonos alphatonos];
+@Omegatonos = [Omegatonos omegatonos];
+@hyphenarmn = [hyphen hyphenarmn];
+@Ylongcyr.ss11 = [Ylongcyr.ss11 Ylongdieresiscyr.ss11 ylongcyr.ss11 ylongdieresiscyr.ss11];
+@Ustraightstrokecyr = [Ustraightstrokecyr ustraightstrokecyr];
+@multiple_punctuation-runr = [colon.ss12 multiple_punctuation-runr];
+@single_punctuation-runr = [bullet.ss12 periodcentered.ss12 single_punctuation-runr];
+@manGeor = [ManGeor manGeor];
+@narGeor = [NarGeor narGeor];
+@parGeor = [ParGeor parGeor];
+@raeGeor = [RaeGeor RaeGeor.ss13 raeGeor raeGeor.ss13];
+@sanGeor = [SanGeor sanGeor];
+@shinGeor = [ShinGeor shinGeor];
+@chinGeor = [ChinGeor chinGeor];
+@xanGeor = [XanGeor xanGeor];
+@haeGeor = [HaeGeor haeGeor];
+@jilGeor = [JilGeor jilGeor];
+@cilGeor = [CilGeor cilGeor];
+@raeGeor.ss14 = [RaeGeor.ss14 raeGeor.ss14];
+@raeGeor.ss15 = [RaeGeor.ss15 raeGeor.ss15];
+#/< kernclasses
+#< classes
+
+#/> classes
+#/> otclasses
+@ordn = [zero one two three four five six seven eight nine];
+#/< otclasses
+
+#/> kernclasses
+@A = [A Aacute Abreve Abrevecyr Acircumflex Acyr Adieresis Adieresiscyr Agrave Alpha Amacron Aogonek Aring Atilde a aacute abreve abrevecyr acircumflex acyr adieresis adieresiscyr agrave alpha amacron aogonek aring atilde];
+@B = [B Beta Vecyr b beta vecyr];
+@C = [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent Escyr Estailcyr Eukrcyr c cacute ccaron ccedilla ccircumflex cdotaccent escyr estailcyr eukrcyr];
+@D = [D Dcaron d dcaron];
+@E = [E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eogonek Epsilon Iebrevecyr Iecyr Iegravecyr Iocyr e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek epsilon iebrevecyr iecyr iegravecyr iocyr];
+@F = [F f];
+@G = [G Gbreve Gcircumflex Gcommaaccent Gdotaccent Sjekomicyr g gbreve gcircumflex gcommaaccent gdotaccent sjekomicyr];
+@H = [Encyr Eng Enhookcyr Eta H Hcircumflex Icyr Idieresiscyr Igravecyr Imacroncyr Ishortcyr N Nacute Ncaron Ncommaaccent Ntilde Nu Pecyr Pi encyr eng enhookcyr eta h hcircumflex icyr idieresiscyr igravecyr imacroncyr ishortcyr n nacute ncaron ncommaaccent ntilde nu pecyr pi];
+@I = [I I.ss02 Iacute Ibreve Icircumflex Idieresis Idotaccent Idotaccent.ss02 Igrave Imacron Iogonek Itilde];
+@i = [Iota Iukrcyr Palochkacyr dotlessi dotlessi.ss02 i i.ss02 iota iukrcyr palochkacyr];
+@J = [J Jcircumflex dotlessj j jcircumflex];
+@K = [K Kaaleutcyr Kacyr Kappa Kaverticalstrokecyr Kcommaaccent Kjecyr k kaaleutcyr kacyr kappa kaverticalstrokecyr kcommaaccent kgreenlandic kjecyr];
+@L = [L Lacute Lcaron Lcommaaccent Ldot l lacute lcaron lcommaaccent ldot];
+@M = [Emcyr M Mu emcyr m mu];
+@O = [O Oacute Obarcyr Obardieresiscyr Obreve Ocircumflex Ocyr Odieresis Odieresiscyr Ograve Oharmn Ohungarumlaut Omacron Omicron Omicrontonos Oslash Otilde Theta o oacute obarcyr obardieresiscyr obreve ocircumflex ocyr odieresis odieresiscyr ograve oharmn ohungarumlaut omacron omicron omicrontonos oslash otilde theta];
+@P = [Ercyr Ertickcyr P Rho ercyr ertickcyr p rho];
+@Q = [Q Qacyr q qacyr];
+@R = [R Racute Rcaron Rcommaaccent r racute rcaron rcommaaccent];
+@S = [Dzecyr S Sacute Scaron Scedilla Scircumflex Scommaaccent Tiwnarmn dzecyr s sacute scaron scedilla scircumflex scommaaccent tiwnarmn];
+@T = [T Tau Tcaron Tcedilla Tcommaaccent Tecyr Tetailcyr t tau tcaron tcedilla tcommaaccent tecyr tetailcyr];
+@U = [U Uacute Ubreve Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring Utilde u uacute ubreve ucircumflex udieresis ugrave uhungarumlaut umacron uogonek uring utilde];
+@V = [V u10C1F v];
+@W = [W Wacute Wcircumflex Wdieresis Wecyr Wgrave w wacute wcircumflex wdieresis wecyr wgrave];
+@X = [Chi Hacyr X chi hacyr u10C13 x];
+@Y = [Uacutedblcyr Ucyr Udieresiscyr Umacroncyr Upsilon Upsilondieresis Ushortcyr Y Yacute Ycircumflex Ydieresis Ygrave uacutedblcyr ucyr udieresiscyr umacroncyr upsilon upsilondieresis upsilondieresistonos ushortcyr y yacute ycircumflex ydieresis ygrave];
+@Z = [Z Zacute Zcaron Zdotaccent Zeta Zstroke z zacute zcaron zdotaccent zeta zstroke];
+@Becyr = [Becyr becyr];
+@Gecyr = [Gamma Gecyr Getailcyr Geupcyr Gjecyr gamma gecyr getailcyr geupcyr gjecyr];
+@Decyr = [Decyr decyr];
+@Zhecyr = [Zhebrevecyr Zhecyr Zhedieresiscyr zhebrevecyr zhecyr zhedieresiscyr];
+@Zecyr = [Zecyr Zedieresiscyr Zetailcyr zecyr zedieresiscyr zetailcyr];
+@Elcyr = [Elcyr Lambda elcyr lambda];
+@Efcyr = [Efcyr Phi Piwrarmn efcyr phi piwrarmn];
+@Tsecyr = [Ensharptailcyr Entailcyr Ndescender Petailcyr Tsecyr ensharptailcyr entailcyr ndescender petailcyr tsecyr];
+@Checyr = [Checyr Chedieresiscyr Chekhakascyr Chevertcyr checyr chedieresiscyr chekhakascyr chevertcyr];
+@Shacyr = [Shacyr shacyr];
+@Shchacyr = [Shchacyr shchacyr];
+@Hardcyr = [Hardcyr hardcyr];
+@Ylongcyr = [Ylongcyr Ylongdieresiscyr ylongcyr ylongdieresiscyr];
+@Softcyr = [Softcyr softcyr];
+@Ereversedcyr = [Ereversedcyr Ereverseddieresiscyr ereversedcyr ereverseddieresiscyr];
+@Yucyr = [Yucyr yucyr];
+@Yacyr = [Yacyr yacyr];
+@Schwa = [Schwa Schwacyr Schwadieresiscyr schwa schwacyr schwadieresiscyr];
+@Gestrokecyr = [Gestrokecyr gestrokecyr];
+@Ustraightcyr = [Upsilon.ss05 Upsilondieresis.ss05 Ustraightcyr Y.ss05 Yacute.ss05 Ycircumflex.ss05 Ydieresis.ss05 Ygrave.ss05 upsilon.ss05 upsilondieresis.ss05 upsilondieresistonos.ss05 ustraightcyr y.ss05 yacute.ss05 ycircumflex.ss05 ydieresis.ss05 ygrave.ss05];
+@Katailcyr = [Katailcyr katailcyr];
+@Shhacyr = [Shhacyr shhacyr];
+@Hbar = [Hbar hbar];
+@Ljecyr = [Ljecyr ljecyr];
+@Njecyr = [Njecyr njecyr];
+@Enmiddlehookcyr = [Enmiddlehookcyr enmiddlehookcyr];
+@Elmiddlehookcyr = [Elmiddlehookcyr elmiddlehookcyr];
+@Elsharptailcyr = [Elhookcyr Elsharptailcyr elhookcyr elsharptailcyr];
+@Ishortsharptailcyr = [Ishortsharptailcyr ishortsharptailcyr];
+@Njekomicyr = [Njekomicyr njekomicyr];
+@Ljekomicyr = [Ljekomicyr ljekomicyr];
+@AE = [AE Aiecyr ae aiecyr];
+@OE = [OE oe];
+@Gehookcyr = [Gehookcyr gehookcyr];
+@Djecyr = [Djecyr djecyr];
+@Tshecyr = [Tshecyr tshecyr];
+@Oi = [Oi oi];
+@Reversedzecyr = [Reversedzecyr reversedzecyr];
+@Elcyr.ss01 = [Elcyr.ss01 elcyr.ss01];
+@Decyr.ss01 = [Decyr.ss01 decyr.ss01];
+@Cheabkhcyr = [Cheabkhcyr Cheabkhtailcyr cheabkhcyr cheabkhtailcyr];
+@Dekomicyr = [Dekomicyr dekomicyr];
+@Djekomicyr = [Djekomicyr djekomicyr];
+@Emsharptailcyr = [Emsharptailcyr emsharptailcyr];
+@Kahookcyr = [Kahookcyr kahookcyr];
+@Kastrokecyr = [Kastrokecyr kastrokecyr];
+@Xatailcyr = [Xatailcyr xatailcyr];
+@Kabashkcyr = [Kabashkcyr kabashkcyr];
+@Zhetailcyr = [Zhetailcyr zhetailcyr];
+@Zjekomicyr = [Zjekomicyr zjekomicyr];
+@Dzjekomicyr = [Dzjekomicyr dzjekomicyr];
+@Tbar = [Tbar tbar];
+@Enhookleftcyr = [Enhookleftcyr enhookleftcyr];
+@Lslash = [Lslash lslash];
+@Tjekomicyr = [Tjekomicyr tjekomicyr];
+@Lhacyr = [Lhacyr lhacyr];
+@Dzzhecyr = [Dzzhecyr dzzhecyr];
+@Engecyr = [Engecyr engecyr];
+@Dchecyr = [Dchecyr dchecyr];
+@Rhacyr = [Rhacyr rhacyr];
+@Dzeabkhcyr = [Dzeabkhcyr dzeabkhcyr];
+@Shhatailcyr = [Shhatailcyr shhatailcyr];
+@Eltailcyr = [Eltailcyr eltailcyr];
+@Yaecyr = [Yaecyr yaecyr];
+@Haabkhcyr = [Haabkhcyr haabkhcyr];
+@Pehookcyr = [Pehookcyr pehookcyr];
+@Chetailcyr = [Chetailcyr chetailcyr];
+@Tetsecyr = [Tetsecyr tetsecyr];
+@Semisoftcyr = [Semisoftcyr semisoftcyr];
+@Dzhecyr = [Dzhecyr dzhecyr];
+@Jecyr = [Jecyr jecyr];
+@Delta = [Delta delta increment];
+@Thorn = [Thorn thorn];
+@eth = [Dcroat Eth dcroat eth];
+@Yukrcyr = [Iotadieresis Yukrcyr idieresis iotadieresis iotadieresistonos yukrcyr];
+@E.ss03 = [E.ss03 Eacute.ss03 Ebreve.ss03 Ecaron.ss03 Ecircumflex.ss03 Edieresis.ss03 Edotaccent.ss03 Egrave.ss03 Emacron.ss03 Eogonek.ss03 Epsilon.ss03 Iebrevecyr.ss03 Iecyr.ss03 Iegravecyr.ss03 Iocyr.ss03 e.ss03 eacute.ss03 ebreve.ss03 ecaron.ss03 ecircumflex.ss03 edieresis.ss03 edotaccent.ss03 egrave.ss03 emacron.ss03 eogonek.ss03 epsilon.ss03 iebrevecyr.ss03 iecyr.ss03 iegravecyr.ss03 iocyr.ss03];
+@Upsilontonos.ss05 = [Upsilontonos.ss05 upsilontonos.ss05];
+@Epsilontonos.ss03 = [Epsilontonos Epsilontonos.ss03 epsilontonos epsilontonos.ss03];
+@Y.ss04 = [Uacutedblcyr.ss04 Ucyr.ss04 Umacroncyr.ss04 Ushortcyr.ss04 Y.ss04 Yacute.ss04 Ycircumflex.ss04 Ydieresis.ss04 Ygrave.ss04 uacutedblcyr.ss04 ucyr.ss04 umacroncyr.ss04 ushortcyr.ss04 y.ss04 yacute.ss04 ycircumflex.ss04 ydieresis.ss04 ygrave.ss04];
+@Omega = [Omega omega];
+@Etatonos = [Etatonos etatonos];
+@Iotatonos = [Iotatonos iotatonos];
+@Upsilontonos = [Upsilontonos upsilontonos];
+@Xi = [Xi xi];
+@Sigma = [Sigma sigma sigmafinal];
+@Psi = [Psi psi];
+@bitikcircle = [u10C17 u10C26 u10C27];
+@bitikV = [u10C10 u10C32_zerowidthjoiner_u10C03];
+@Aybarmn = [Aybarmn aybarmn];
+@Benarmn = [Benarmn benarmn];
+@Gimarmn = [Gimarmn gimarmn];
+@Daarmn = [Daarmn daarmn];
+@Echarmn = [Echarmn echarmn];
+@Zaarmn = [Zaarmn zaarmn];
+@Eharmn = [Eharmn eharmn];
+@Etarmn = [Etarmn etarmn];
+@Toarmn = [Toarmn toarmn];
+@Zhearmn = [Zhearmn zhearmn];
+@Iniarmn = [Iniarmn iniarmn];
+@Liwnarmn = [Liwnarmn liwnarmn];
+@Xeharmn = [Xeharmn xeharmn];
+@Caarmn = [Caarmn caarmn];
+@Kenarmn = [Kenarmn kenarmn];
+@Hoarmn = [Hoarmn hoarmn];
+@Jaarmn = [Jaarmn jaarmn];
+@Ghadarmn = [Ghadarmn ghadarmn];
+@Cheharmn = [Cheharmn cheharmn];
+@Menarmn = [Menarmn menarmn];
+@Yiarmn = [Yiarmn yiarmn];
+@Nowarmn = [Nowarmn nowarmn];
+@Shaarmn = [Shaarmn shaarmn];
+@Voarmn = [Voarmn voarmn];
+@Chaarmn = [Chaarmn chaarmn];
+@Peharmn = [Peharmn peharmn];
+@Jheharmn = [Jheharmn jheharmn];
+@Raarmn = [Raarmn raarmn];
+@Vewarmn = [Vewarmn vewarmn];
+@Reharmn = [Reharmn reharmn];
+@Coarmn = [Coarmn coarmn];
+@Keharmn = [Keharmn keharmn];
+@Feharmn = [Feharmn feharmn];
+@U.ss06 = [Seharmn U.ss06 Uacute.ss06 Ubreve.ss06 Ucircumflex.ss06 Udieresis.ss06 Ugrave.ss06 Uhungarumlaut.ss06 Umacron.ss06 Uogonek.ss06 Uring.ss06 Utilde.ss06 seharmn u.ss06 uacute.ss06 ubreve.ss06 ucircumflex.ss06 udieresis.ss06 ugrave.ss06 uhungarumlaut.ss06 umacron.ss06 uogonek.ss06 uring.ss06 utilde.ss06];
+@Yiwnarmn = [Yiwnarmn yiwnarmn];
+@Yiwnarmn.ss09 = [Yiwnarmn.ss09 yiwnarmn.ss09];
+@Zaarmn.ss10 = [Zaarmn.ss10 zaarmn.ss10];
+@Jaarmn.ss10 = [Jaarmn.ss10 jaarmn.ss10];
+@Cheharmn.ss10 = [Cheharmn.ss10 cheharmn.ss10];
+@Jheharmn.ss10 = [Jheharmn.ss10 jheharmn.ss10];
+@Alphatonos = [Alphatonos alphatonos];
+@Omegatonos = [Omegatonos omegatonos];
+@hyphenarmn = [hyphen hyphenarmn];
+@Ylongcyr.ss11 = [Ylongcyr.ss11 Ylongdieresiscyr.ss11 ylongcyr.ss11 ylongdieresiscyr.ss11];
+@Ustraightstrokecyr = [Ustraightstrokecyr ustraightstrokecyr];
+@multiple_punctuation-runr = [colon.ss12 multiple_punctuation-runr];
+@single_punctuation-runr = [bullet.ss12 periodcentered.ss12 single_punctuation-runr];
+@manGeor = [ManGeor manGeor];
+@narGeor = [NarGeor narGeor];
+@parGeor = [ParGeor parGeor];
+@raeGeor = [RaeGeor RaeGeor.ss13 raeGeor raeGeor.ss13];
+@sanGeor = [SanGeor sanGeor];
+@shinGeor = [ShinGeor shinGeor];
+@chinGeor = [ChinGeor chinGeor];
+@xanGeor = [XanGeor xanGeor];
+@haeGeor = [HaeGeor haeGeor];
+@jilGeor = [JilGeor jilGeor];
+@cilGeor = [CilGeor cilGeor];
+@raeGeor.ss14 = [RaeGeor.ss14 raeGeor.ss14];
+@raeGeor.ss15 = [RaeGeor.ss15 raeGeor.ss15];
+#/< kernclasses
+#/< classes
+
+#/> classes
+#/> otclasses
+@ordn = [zero one two three four five six seven eight nine];
+#/< otclasses
+
+#/> kernclasses
+@A = [A Aacute Abreve Abrevecyr Acircumflex Acyr Adieresis Adieresiscyr Agrave Alpha Amacron Aogonek Aring Atilde a aacute abreve abrevecyr acircumflex acyr adieresis adieresiscyr agrave alpha amacron aogonek aring atilde];
+@B = [B Beta Vecyr b beta vecyr];
+@C = [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent Escyr Estailcyr Eukrcyr c cacute ccaron ccedilla ccircumflex cdotaccent escyr estailcyr eukrcyr];
+@D = [D Dcaron d dcaron];
+@E = [E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eogonek Epsilon Iebrevecyr Iecyr Iegravecyr Iocyr e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek epsilon iebrevecyr iecyr iegravecyr iocyr];
+@F = [F f];
+@G = [G Gbreve Gcircumflex Gcommaaccent Gdotaccent Sjekomicyr g gbreve gcircumflex gcommaaccent gdotaccent sjekomicyr];
+@H = [Encyr Eng Enhookcyr Eta H Hcircumflex Icyr Idieresiscyr Igravecyr Imacroncyr Ishortcyr N Nacute Ncaron Ncommaaccent Ntilde Nu Pecyr Pi encyr eng enhookcyr eta h hcircumflex icyr idieresiscyr igravecyr imacroncyr ishortcyr n nacute ncaron ncommaaccent ntilde nu pecyr pi];
+@I = [I I.ss02 Iacute Ibreve Icircumflex Idieresis Idotaccent Idotaccent.ss02 Igrave Imacron Iogonek Itilde];
+@i = [Iota Iukrcyr Palochkacyr dotlessi dotlessi.ss02 i i.ss02 iota iukrcyr palochkacyr];
+@J = [J Jcircumflex dotlessj j jcircumflex];
+@K = [K Kaaleutcyr Kacyr Kappa Kaverticalstrokecyr Kcommaaccent Kjecyr k kaaleutcyr kacyr kappa kaverticalstrokecyr kcommaaccent kgreenlandic kjecyr];
+@L = [L Lacute Lcaron Lcommaaccent Ldot l lacute lcaron lcommaaccent ldot];
+@M = [Emcyr M Mu emcyr m mu];
+@O = [O Oacute Obarcyr Obardieresiscyr Obreve Ocircumflex Ocyr Odieresis Odieresiscyr Ograve Oharmn Ohungarumlaut Omacron Omicron Omicrontonos Oslash Otilde Theta o oacute obarcyr obardieresiscyr obreve ocircumflex ocyr odieresis odieresiscyr ograve oharmn ohungarumlaut omacron omicron omicrontonos oslash otilde theta];
+@P = [Ercyr Ertickcyr P Rho ercyr ertickcyr p rho];
+@Q = [Q Qacyr q qacyr];
+@R = [R Racute Rcaron Rcommaaccent r racute rcaron rcommaaccent];
+@S = [Dzecyr S Sacute Scaron Scedilla Scircumflex Scommaaccent Tiwnarmn dzecyr s sacute scaron scedilla scircumflex scommaaccent tiwnarmn];
+@T = [T Tau Tcaron Tcedilla Tcommaaccent Tecyr Tetailcyr t tau tcaron tcedilla tcommaaccent tecyr tetailcyr];
+@U = [U Uacute Ubreve Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring Utilde u uacute ubreve ucircumflex udieresis ugrave uhungarumlaut umacron uogonek uring utilde];
+@V = [V u10C1F v];
+@W = [W Wacute Wcircumflex Wdieresis Wecyr Wgrave w wacute wcircumflex wdieresis wecyr wgrave];
+@X = [Chi Hacyr X chi hacyr u10C13 x];
+@Y = [Uacutedblcyr Ucyr Udieresiscyr Umacroncyr Upsilon Upsilondieresis Ushortcyr Y Yacute Ycircumflex Ydieresis Ygrave uacutedblcyr ucyr udieresiscyr umacroncyr upsilon upsilondieresis upsilondieresistonos ushortcyr y yacute ycircumflex ydieresis ygrave];
+@Z = [Z Zacute Zcaron Zdotaccent Zeta Zstroke z zacute zcaron zdotaccent zeta zstroke];
+@Becyr = [Becyr becyr];
+@Gecyr = [Gamma Gecyr Getailcyr Geupcyr Gjecyr gamma gecyr getailcyr geupcyr gjecyr];
+@Decyr = [Decyr decyr];
+@Zhecyr = [Zhebrevecyr Zhecyr Zhedieresiscyr zhebrevecyr zhecyr zhedieresiscyr];
+@Zecyr = [Zecyr Zedieresiscyr Zetailcyr zecyr zedieresiscyr zetailcyr];
+@Elcyr = [Elcyr Lambda elcyr lambda];
+@Efcyr = [Efcyr Phi Piwrarmn efcyr phi piwrarmn];
+@Tsecyr = [Ensharptailcyr Entailcyr Ndescender Petailcyr Tsecyr ensharptailcyr entailcyr ndescender petailcyr tsecyr];
+@Checyr = [Checyr Chedieresiscyr Chekhakascyr Chevertcyr checyr chedieresiscyr chekhakascyr chevertcyr];
+@Shacyr = [Shacyr shacyr];
+@Shchacyr = [Shchacyr shchacyr];
+@Hardcyr = [Hardcyr hardcyr];
+@Ylongcyr = [Ylongcyr Ylongdieresiscyr ylongcyr ylongdieresiscyr];
+@Softcyr = [Softcyr softcyr];
+@Ereversedcyr = [Ereversedcyr Ereverseddieresiscyr ereversedcyr ereverseddieresiscyr];
+@Yucyr = [Yucyr yucyr];
+@Yacyr = [Yacyr yacyr];
+@Schwa = [Schwa Schwacyr Schwadieresiscyr schwa schwacyr schwadieresiscyr];
+@Gestrokecyr = [Gestrokecyr gestrokecyr];
+@Ustraightcyr = [Upsilon.ss05 Upsilondieresis.ss05 Ustraightcyr Y.ss05 Yacute.ss05 Ycircumflex.ss05 Ydieresis.ss05 Ygrave.ss05 upsilon.ss05 upsilondieresis.ss05 upsilondieresistonos.ss05 ustraightcyr y.ss05 yacute.ss05 ycircumflex.ss05 ydieresis.ss05 ygrave.ss05];
+@Katailcyr = [Katailcyr katailcyr];
+@Shhacyr = [Shhacyr shhacyr];
+@Hbar = [Hbar hbar];
+@Ljecyr = [Ljecyr ljecyr];
+@Njecyr = [Njecyr njecyr];
+@Enmiddlehookcyr = [Enmiddlehookcyr enmiddlehookcyr];
+@Elmiddlehookcyr = [Elmiddlehookcyr elmiddlehookcyr];
+@Elsharptailcyr = [Elhookcyr Elsharptailcyr elhookcyr elsharptailcyr];
+@Ishortsharptailcyr = [Ishortsharptailcyr ishortsharptailcyr];
+@Njekomicyr = [Njekomicyr njekomicyr];
+@Ljekomicyr = [Ljekomicyr ljekomicyr];
+@AE = [AE Aiecyr ae aiecyr];
+@OE = [OE oe];
+@Gehookcyr = [Gehookcyr gehookcyr];
+@Djecyr = [Djecyr djecyr];
+@Tshecyr = [Tshecyr tshecyr];
+@Oi = [Oi oi];
+@Reversedzecyr = [Reversedzecyr reversedzecyr];
+@Elcyr.ss01 = [Elcyr.ss01 elcyr.ss01];
+@Decyr.ss01 = [Decyr.ss01 decyr.ss01];
+@Cheabkhcyr = [Cheabkhcyr Cheabkhtailcyr cheabkhcyr cheabkhtailcyr];
+@Dekomicyr = [Dekomicyr dekomicyr];
+@Djekomicyr = [Djekomicyr djekomicyr];
+@Emsharptailcyr = [Emsharptailcyr emsharptailcyr];
+@Kahookcyr = [Kahookcyr kahookcyr];
+@Kastrokecyr = [Kastrokecyr kastrokecyr];
+@Xatailcyr = [Xatailcyr xatailcyr];
+@Kabashkcyr = [Kabashkcyr kabashkcyr];
+@Zhetailcyr = [Zhetailcyr zhetailcyr];
+@Zjekomicyr = [Zjekomicyr zjekomicyr];
+@Dzjekomicyr = [Dzjekomicyr dzjekomicyr];
+@Tbar = [Tbar tbar];
+@Enhookleftcyr = [Enhookleftcyr enhookleftcyr];
+@Lslash = [Lslash lslash];
+@Tjekomicyr = [Tjekomicyr tjekomicyr];
+@Lhacyr = [Lhacyr lhacyr];
+@Dzzhecyr = [Dzzhecyr dzzhecyr];
+@Engecyr = [Engecyr engecyr];
+@Dchecyr = [Dchecyr dchecyr];
+@Rhacyr = [Rhacyr rhacyr];
+@Dzeabkhcyr = [Dzeabkhcyr dzeabkhcyr];
+@Shhatailcyr = [Shhatailcyr shhatailcyr];
+@Eltailcyr = [Eltailcyr eltailcyr];
+@Yaecyr = [Yaecyr yaecyr];
+@Haabkhcyr = [Haabkhcyr haabkhcyr];
+@Pehookcyr = [Pehookcyr pehookcyr];
+@Chetailcyr = [Chetailcyr chetailcyr];
+@Tetsecyr = [Tetsecyr tetsecyr];
+@Semisoftcyr = [Semisoftcyr semisoftcyr];
+@Dzhecyr = [Dzhecyr dzhecyr];
+@Jecyr = [Jecyr jecyr];
+@Delta = [Delta delta increment];
+@Thorn = [Thorn thorn];
+@eth = [Dcroat Eth dcroat eth];
+@Yukrcyr = [Iotadieresis Yukrcyr idieresis iotadieresis iotadieresistonos yukrcyr];
+@E.ss03 = [E.ss03 Eacute.ss03 Ebreve.ss03 Ecaron.ss03 Ecircumflex.ss03 Edieresis.ss03 Edotaccent.ss03 Egrave.ss03 Emacron.ss03 Eogonek.ss03 Epsilon.ss03 Iebrevecyr.ss03 Iecyr.ss03 Iegravecyr.ss03 Iocyr.ss03 e.ss03 eacute.ss03 ebreve.ss03 ecaron.ss03 ecircumflex.ss03 edieresis.ss03 edotaccent.ss03 egrave.ss03 emacron.ss03 eogonek.ss03 epsilon.ss03 iebrevecyr.ss03 iecyr.ss03 iegravecyr.ss03 iocyr.ss03];
+@Upsilontonos.ss05 = [Upsilontonos.ss05 upsilontonos.ss05];
+@Epsilontonos.ss03 = [Epsilontonos Epsilontonos.ss03 epsilontonos epsilontonos.ss03];
+@Y.ss04 = [Uacutedblcyr.ss04 Ucyr.ss04 Umacroncyr.ss04 Ushortcyr.ss04 Y.ss04 Yacute.ss04 Ycircumflex.ss04 Ydieresis.ss04 Ygrave.ss04 uacutedblcyr.ss04 ucyr.ss04 umacroncyr.ss04 ushortcyr.ss04 y.ss04 yacute.ss04 ycircumflex.ss04 ydieresis.ss04 ygrave.ss04];
+@Omega = [Omega omega];
+@Etatonos = [Etatonos etatonos];
+@Iotatonos = [Iotatonos iotatonos];
+@Upsilontonos = [Upsilontonos upsilontonos];
+@Xi = [Xi xi];
+@Sigma = [Sigma sigma sigmafinal];
+@Psi = [Psi psi];
+@bitikcircle = [u10C17 u10C26 u10C27];
+@bitikV = [u10C10 u10C32_zerowidthjoiner_u10C03];
+@Aybarmn = [Aybarmn aybarmn];
+@Benarmn = [Benarmn benarmn];
+@Gimarmn = [Gimarmn gimarmn];
+@Daarmn = [Daarmn daarmn];
+@Echarmn = [Echarmn echarmn];
+@Zaarmn = [Zaarmn zaarmn];
+@Eharmn = [Eharmn eharmn];
+@Etarmn = [Etarmn etarmn];
+@Toarmn = [Toarmn toarmn];
+@Zhearmn = [Zhearmn zhearmn];
+@Iniarmn = [Iniarmn iniarmn];
+@Liwnarmn = [Liwnarmn liwnarmn];
+@Xeharmn = [Xeharmn xeharmn];
+@Caarmn = [Caarmn caarmn];
+@Kenarmn = [Kenarmn kenarmn];
+@Hoarmn = [Hoarmn hoarmn];
+@Jaarmn = [Jaarmn jaarmn];
+@Ghadarmn = [Ghadarmn ghadarmn];
+@Cheharmn = [Cheharmn cheharmn];
+@Menarmn = [Menarmn menarmn];
+@Yiarmn = [Yiarmn yiarmn];
+@Nowarmn = [Nowarmn nowarmn];
+@Shaarmn = [Shaarmn shaarmn];
+@Voarmn = [Voarmn voarmn];
+@Chaarmn = [Chaarmn chaarmn];
+@Peharmn = [Peharmn peharmn];
+@Jheharmn = [Jheharmn jheharmn];
+@Raarmn = [Raarmn raarmn];
+@Vewarmn = [Vewarmn vewarmn];
+@Reharmn = [Reharmn reharmn];
+@Coarmn = [Coarmn coarmn];
+@Keharmn = [Keharmn keharmn];
+@Feharmn = [Feharmn feharmn];
+@U.ss06 = [Seharmn U.ss06 Uacute.ss06 Ubreve.ss06 Ucircumflex.ss06 Udieresis.ss06 Ugrave.ss06 Uhungarumlaut.ss06 Umacron.ss06 Uogonek.ss06 Uring.ss06 Utilde.ss06 seharmn u.ss06 uacute.ss06 ubreve.ss06 ucircumflex.ss06 udieresis.ss06 ugrave.ss06 uhungarumlaut.ss06 umacron.ss06 uogonek.ss06 uring.ss06 utilde.ss06];
+@Yiwnarmn = [Yiwnarmn yiwnarmn];
+@Yiwnarmn.ss09 = [Yiwnarmn.ss09 yiwnarmn.ss09];
+@Zaarmn.ss10 = [Zaarmn.ss10 zaarmn.ss10];
+@Jaarmn.ss10 = [Jaarmn.ss10 jaarmn.ss10];
+@Cheharmn.ss10 = [Cheharmn.ss10 cheharmn.ss10];
+@Jheharmn.ss10 = [Jheharmn.ss10 jheharmn.ss10];
+@Alphatonos = [Alphatonos alphatonos];
+@Omegatonos = [Omegatonos omegatonos];
+@hyphenarmn = [hyphen hyphenarmn];
+@Ylongcyr.ss11 = [Ylongcyr.ss11 Ylongdieresiscyr.ss11 ylongcyr.ss11 ylongdieresiscyr.ss11];
+@Ustraightstrokecyr = [Ustraightstrokecyr ustraightstrokecyr];
+@multiple_punctuation-runr = [colon.ss12 multiple_punctuation-runr];
+@single_punctuation-runr = [bullet.ss12 periodcentered.ss12 single_punctuation-runr];
+#/< kernclasses
+#/< classes
+
+#/> classes
+#/> otclasses
+@ordn = [zero one two three four five six seven eight nine];
+#/< otclasses
+
+#/> kernclasses
+@A = [A Aacute Abreve Abrevecyr Acircumflex Acyr Adieresis Adieresiscyr Agrave Alpha Amacron Aogonek Aring Atilde a aacute abreve abrevecyr acircumflex acyr adieresis adieresiscyr agrave alpha amacron aogonek aring atilde];
+@B = [B Beta Vecyr b beta vecyr];
+@C = [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent Escyr Estailcyr Eukrcyr c cacute ccaron ccedilla ccircumflex cdotaccent escyr estailcyr eukrcyr];
+@D = [D Dcaron d dcaron];
+@E = [E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eogonek Epsilon Iebrevecyr Iecyr Iegravecyr Iocyr e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek epsilon iebrevecyr iecyr iegravecyr iocyr];
+@F = [F f];
+@G = [G Gbreve Gcircumflex Gcommaaccent Gdotaccent Sjekomicyr g gbreve gcircumflex gcommaaccent gdotaccent sjekomicyr];
+@H = [Encyr Eng Enhookcyr Eta H Hcircumflex Icyr Idieresiscyr Igravecyr Imacroncyr Ishortcyr N Nacute Ncaron Ncommaaccent Ntilde Nu Pecyr Pi encyr eng enhookcyr eta h hcircumflex icyr idieresiscyr igravecyr imacroncyr ishortcyr n nacute ncaron ncommaaccent ntilde nu pecyr pi];
+@I = [I I.ss02 Iacute Ibreve Icircumflex Idieresis Idotaccent Idotaccent.ss02 Igrave Imacron Iogonek Itilde];
+@i = [Iota Iukrcyr Palochkacyr dotlessi dotlessi.ss02 i i.ss02 iota iukrcyr palochkacyr];
+@J = [J Jcircumflex dotlessj j jcircumflex];
+@K = [K Kaaleutcyr Kacyr Kappa Kaverticalstrokecyr Kcommaaccent Kjecyr k kaaleutcyr kacyr kappa kaverticalstrokecyr kcommaaccent kgreenlandic kjecyr];
+@L = [L Lacute Lcaron Lcommaaccent Ldot l lacute lcaron lcommaaccent ldot];
+@M = [Emcyr M Mu emcyr m mu];
+@O = [O Oacute Obarcyr Obardieresiscyr Obreve Ocircumflex Ocyr Odieresis Odieresiscyr Ograve Oharmn Ohungarumlaut Omacron Omicron Omicrontonos Oslash Otilde Theta o oacute obarcyr obardieresiscyr obreve ocircumflex ocyr odieresis odieresiscyr ograve oharmn ohungarumlaut omacron omicron omicrontonos oslash otilde theta];
+@P = [Ercyr Ertickcyr P Rho ercyr ertickcyr p rho];
+@Q = [Q Qacyr q qacyr];
+@R = [R Racute Rcaron Rcommaaccent r racute rcaron rcommaaccent];
+@S = [Dzecyr S Sacute Scaron Scedilla Scircumflex Scommaaccent Tiwnarmn dzecyr s sacute scaron scedilla scircumflex scommaaccent tiwnarmn];
+@T = [T Tau Tcaron Tcedilla Tcommaaccent Tecyr Tetailcyr t tau tcaron tcedilla tcommaaccent tecyr tetailcyr];
+@U = [U Uacute Ubreve Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring Utilde u uacute ubreve ucircumflex udieresis ugrave uhungarumlaut umacron uogonek uring utilde];
+@V = [V u10C1F v];
+@W = [W Wacute Wcircumflex Wdieresis Wecyr Wgrave w wacute wcircumflex wdieresis wecyr wgrave];
+@X = [Chi Hacyr X chi hacyr u10C13 x];
+@Y = [Uacutedblcyr Ucyr Udieresiscyr Umacroncyr Upsilon Upsilondieresis Ushortcyr Y Yacute Ycircumflex Ydieresis Ygrave uacutedblcyr ucyr udieresiscyr umacroncyr upsilon upsilondieresis upsilondieresistonos ushortcyr y yacute ycircumflex ydieresis ygrave];
+@Z = [Z Zacute Zcaron Zdotaccent Zeta Zstroke z zacute zcaron zdotaccent zeta zstroke];
+@Becyr = [Becyr becyr];
+@Gecyr = [Gamma Gecyr Getailcyr Geupcyr Gjecyr gamma gecyr getailcyr geupcyr gjecyr];
+@Decyr = [Decyr decyr];
+@Zhecyr = [Zhebrevecyr Zhecyr Zhedieresiscyr zhebrevecyr zhecyr zhedieresiscyr];
+@Zecyr = [Zecyr Zedieresiscyr Zetailcyr zecyr zedieresiscyr zetailcyr];
+@Elcyr = [Elcyr Lambda elcyr lambda];
+@Efcyr = [Efcyr Phi Piwrarmn efcyr phi piwrarmn];
+@Tsecyr = [Ensharptailcyr Entailcyr Ndescender Petailcyr Tsecyr ensharptailcyr entailcyr ndescender petailcyr tsecyr];
+@Checyr = [Checyr Chedieresiscyr Chekhakascyr Chevertcyr checyr chedieresiscyr chekhakascyr chevertcyr];
+@Shacyr = [Shacyr shacyr];
+@Shchacyr = [Shchacyr shchacyr];
+@Hardcyr = [Hardcyr hardcyr];
+@Ylongcyr = [Ylongcyr Ylongdieresiscyr ylongcyr ylongdieresiscyr];
+@Softcyr = [Softcyr softcyr];
+@Ereversedcyr = [Ereversedcyr Ereverseddieresiscyr ereversedcyr ereverseddieresiscyr];
+@Yucyr = [Yucyr yucyr];
+@Yacyr = [Yacyr yacyr];
+@Schwa = [Schwa Schwacyr Schwadieresiscyr schwa schwacyr schwadieresiscyr];
+@Gestrokecyr = [Gestrokecyr gestrokecyr];
+@Ustraightcyr = [Upsilon.ss05 Upsilondieresis.ss05 Ustraightcyr Y.ss05 Yacute.ss05 Ycircumflex.ss05 Ydieresis.ss05 Ygrave.ss05 upsilon.ss05 upsilondieresis.ss05 upsilondieresistonos.ss05 ustraightcyr y.ss05 yacute.ss05 ycircumflex.ss05 ydieresis.ss05 ygrave.ss05];
+@Katailcyr = [Katailcyr katailcyr];
+@Shhacyr = [Shhacyr shhacyr];
+@Hbar = [Hbar hbar];
+@Ljecyr = [Ljecyr ljecyr];
+@Njecyr = [Njecyr njecyr];
+@Enmiddlehookcyr = [Enmiddlehookcyr enmiddlehookcyr];
+@Elmiddlehookcyr = [Elmiddlehookcyr elmiddlehookcyr];
+@Elsharptailcyr = [Elhookcyr Elsharptailcyr elhookcyr elsharptailcyr];
+@Ishortsharptailcyr = [Ishortsharptailcyr ishortsharptailcyr];
+@Njekomicyr = [Njekomicyr njekomicyr];
+@Ljekomicyr = [Ljekomicyr ljekomicyr];
+@AE = [AE Aiecyr ae aiecyr];
+@OE = [OE oe];
+@Gehookcyr = [Gehookcyr gehookcyr];
+@Djecyr = [Djecyr djecyr];
+@Tshecyr = [Tshecyr tshecyr];
+@Oi = [Oi oi];
+@Reversedzecyr = [Reversedzecyr reversedzecyr];
+@Elcyr.ss01 = [Elcyr.ss01 elcyr.ss01];
+@Decyr.ss01 = [Decyr.ss01 decyr.ss01];
+@Cheabkhcyr = [Cheabkhcyr Cheabkhtailcyr cheabkhcyr cheabkhtailcyr];
+@Dekomicyr = [Dekomicyr dekomicyr];
+@Djekomicyr = [Djekomicyr djekomicyr];
+@Emsharptailcyr = [Emsharptailcyr emsharptailcyr];
+@Kahookcyr = [Kahookcyr kahookcyr];
+@Kastrokecyr = [Kastrokecyr kastrokecyr];
+@Xatailcyr = [Xatailcyr xatailcyr];
+@Kabashkcyr = [Kabashkcyr kabashkcyr];
+@Zhetailcyr = [Zhetailcyr zhetailcyr];
+@Zjekomicyr = [Zjekomicyr zjekomicyr];
+@Dzjekomicyr = [Dzjekomicyr dzjekomicyr];
+@Tbar = [Tbar tbar];
+@Enhookleftcyr = [Enhookleftcyr enhookleftcyr];
+@Lslash = [Lslash lslash];
+@Tjekomicyr = [Tjekomicyr tjekomicyr];
+@Lhacyr = [Lhacyr lhacyr];
+@Dzzhecyr = [Dzzhecyr dzzhecyr];
+@Engecyr = [Engecyr engecyr];
+@Dchecyr = [Dchecyr dchecyr];
+@Rhacyr = [Rhacyr rhacyr];
+@Dzeabkhcyr = [Dzeabkhcyr dzeabkhcyr];
+@Shhatailcyr = [Shhatailcyr shhatailcyr];
+@Eltailcyr = [Eltailcyr eltailcyr];
+@Yaecyr = [Yaecyr yaecyr];
+@Haabkhcyr = [Haabkhcyr haabkhcyr];
+@Pehookcyr = [Pehookcyr pehookcyr];
+@Chetailcyr = [Chetailcyr chetailcyr];
+@Tetsecyr = [Tetsecyr tetsecyr];
+@Semisoftcyr = [Semisoftcyr semisoftcyr];
+@Dzhecyr = [Dzhecyr dzhecyr];
+@Jecyr = [Jecyr jecyr];
+@Delta = [Delta delta increment];
+@Thorn = [Thorn thorn];
+@eth = [Dcroat Eth dcroat eth];
+@Yukrcyr = [Iotadieresis Yukrcyr idieresis iotadieresis iotadieresistonos yukrcyr];
+@E.ss03 = [E.ss03 Eacute.ss03 Ebreve.ss03 Ecaron.ss03 Ecircumflex.ss03 Edieresis.ss03 Edotaccent.ss03 Egrave.ss03 Emacron.ss03 Eogonek.ss03 Epsilon.ss03 Iebrevecyr.ss03 Iecyr.ss03 Iegravecyr.ss03 Iocyr.ss03 e.ss03 eacute.ss03 ebreve.ss03 ecaron.ss03 ecircumflex.ss03 edieresis.ss03 edotaccent.ss03 egrave.ss03 emacron.ss03 eogonek.ss03 epsilon.ss03 iebrevecyr.ss03 iecyr.ss03 iegravecyr.ss03 iocyr.ss03];
+@Upsilontonos.ss05 = [Upsilontonos.ss05 upsilontonos.ss05];
+@Epsilontonos.ss03 = [Epsilontonos Epsilontonos.ss03 epsilontonos epsilontonos.ss03];
+@Y.ss04 = [Uacutedblcyr.ss04 Ucyr.ss04 Umacroncyr.ss04 Ushortcyr.ss04 Y.ss04 Yacute.ss04 Ycircumflex.ss04 Ydieresis.ss04 Ygrave.ss04 uacutedblcyr.ss04 ucyr.ss04 umacroncyr.ss04 ushortcyr.ss04 y.ss04 yacute.ss04 ycircumflex.ss04 ydieresis.ss04 ygrave.ss04];
+@Omega = [Omega omega];
+@Etatonos = [Etatonos etatonos];
+@Iotatonos = [Iotatonos iotatonos];
+@Upsilontonos = [Upsilontonos upsilontonos];
+@Xi = [Xi xi];
+@Sigma = [Sigma sigma sigmafinal];
+@Psi = [Psi psi];
+@bitikcircle = [u10C17 u10C26 u10C27];
+@bitikV = [u10C10 u10C32_zerowidthjoiner_u10C03];
+@Aybarmn = [Aybarmn aybarmn];
+@Benarmn = [Benarmn benarmn];
+@Gimarmn = [Gimarmn gimarmn];
+@Daarmn = [Daarmn daarmn];
+@Echarmn = [Echarmn echarmn];
+@Zaarmn = [Zaarmn zaarmn];
+@Eharmn = [Eharmn eharmn];
+@Etarmn = [Etarmn etarmn];
+@Toarmn = [Toarmn toarmn];
+@Zhearmn = [Zhearmn zhearmn];
+@Iniarmn = [Iniarmn iniarmn];
+@Liwnarmn = [Liwnarmn liwnarmn];
+@Xeharmn = [Xeharmn xeharmn];
+@Caarmn = [Caarmn caarmn];
+@Kenarmn = [Kenarmn kenarmn];
+@Hoarmn = [Hoarmn hoarmn];
+@Jaarmn = [Jaarmn jaarmn];
+@Ghadarmn = [Ghadarmn ghadarmn];
+@Cheharmn = [Cheharmn cheharmn];
+@Menarmn = [Menarmn menarmn];
+@Yiarmn = [Yiarmn yiarmn];
+@Nowarmn = [Nowarmn nowarmn];
+@Shaarmn = [Shaarmn shaarmn];
+@Voarmn = [Voarmn voarmn];
+@Chaarmn = [Chaarmn chaarmn];
+@Peharmn = [Peharmn peharmn];
+@Jheharmn = [Jheharmn jheharmn];
+@Raarmn = [Raarmn raarmn];
+@Vewarmn = [Vewarmn vewarmn];
+@Reharmn = [Reharmn reharmn];
+@Coarmn = [Coarmn coarmn];
+@Keharmn = [Keharmn keharmn];
+@Feharmn = [Feharmn feharmn];
+@U.ss06 = [Seharmn U.ss06 Uacute.ss06 Ubreve.ss06 Ucircumflex.ss06 Udieresis.ss06 Ugrave.ss06 Uhungarumlaut.ss06 Umacron.ss06 Uogonek.ss06 Uring.ss06 Utilde.ss06 seharmn u.ss06 uacute.ss06 ubreve.ss06 ucircumflex.ss06 udieresis.ss06 ugrave.ss06 uhungarumlaut.ss06 umacron.ss06 uogonek.ss06 uring.ss06 utilde.ss06];
+@Yiwnarmn = [Yiwnarmn yiwnarmn];
+@Yiwnarmn.ss09 = [Yiwnarmn.ss09 yiwnarmn.ss09];
+@Zaarmn.ss10 = [Zaarmn.ss10 zaarmn.ss10];
+@Jaarmn.ss10 = [Jaarmn.ss10 jaarmn.ss10];
+@Cheharmn.ss10 = [Cheharmn.ss10 cheharmn.ss10];
+@Jheharmn.ss10 = [Jheharmn.ss10 jheharmn.ss10];
+@Alphatonos = [Alphatonos alphatonos];
+@Omegatonos = [Omegatonos omegatonos];
+@hyphenarmn = [hyphen hyphenarmn];
+@Ylongcyr.ss11 = [Ylongcyr.ss11 Ylongdieresiscyr.ss11 ylongcyr.ss11 ylongdieresiscyr.ss11];
+@Ustraightstrokecyr = [Ustraightstrokecyr ustraightstrokecyr];
+@multiple_punctuation-runr = [colon.ss12 multiple_punctuation-runr];
+@single_punctuation-runr = [bullet.ss12 periodcentered.ss12 single_punctuation-runr];
+#/< kernclasses
+#/< classes
+
+#/> classes
+#/> otclasses
+@ordn = [zero one two three four five six seven eight nine];
+#/< otclasses
+
+#/> kernclasses
+@A = [A Aacute Abreve Abrevecyr Acircumflex Acyr Adieresis Adieresiscyr Agrave Alpha Amacron Aogonek Aring Atilde a aacute abreve abrevecyr acircumflex acyr adieresis adieresiscyr agrave alpha amacron aogonek aring atilde];
+@B = [B Beta Vecyr b beta vecyr];
+@C = [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent Escyr Estailcyr Eukrcyr c cacute ccaron ccedilla ccircumflex cdotaccent escyr estailcyr eukrcyr];
+@D = [D Dcaron d dcaron];
+@E = [E Eacute Ebreve Ecaron Ecircumflex Edieresis Edotaccent Egrave Emacron Eogonek Epsilon Iebrevecyr Iecyr Iegravecyr Iocyr e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek epsilon iebrevecyr iecyr iegravecyr iocyr];
+@F = [F f];
+@G = [G Gbreve Gcircumflex Gcommaaccent Gdotaccent Sjekomicyr g gbreve gcircumflex gcommaaccent gdotaccent sjekomicyr];
+@H = [Encyr Eng Enhookcyr Eta H Hcircumflex Icyr Idieresiscyr Igravecyr Imacroncyr Ishortcyr N Nacute Ncaron Ncommaaccent Ntilde Nu Pecyr Pi encyr eng enhookcyr eta h hcircumflex icyr idieresiscyr igravecyr imacroncyr ishortcyr n nacute ncaron ncommaaccent ntilde nu pecyr pi];
+@I = [I I.ss02 Iacute Ibreve Icircumflex Idieresis Idotaccent Idotaccent.ss02 Igrave Imacron Iogonek Itilde];
+@i = [Iota Iukrcyr Palochkacyr dotlessi dotlessi.ss02 i i.ss02 iota iukrcyr palochkacyr];
+@J = [J Jcircumflex dotlessj j jcircumflex];
+@K = [K Kaaleutcyr Kacyr Kappa Kaverticalstrokecyr Kcommaaccent Kjecyr k kaaleutcyr kacyr kappa kaverticalstrokecyr kcommaaccent kgreenlandic kjecyr];
+@L = [L Lacute Lcaron Lcommaaccent Ldot l lacute lcaron lcommaaccent ldot];
+@M = [Emcyr M Mu emcyr m mu];
+@O = [O Oacute Obarcyr Obardieresiscyr Obreve Ocircumflex Ocyr Odieresis Odieresiscyr Ograve Oharmn Ohungarumlaut Omacron Omicron Omicrontonos Oslash Otilde Theta o oacute obarcyr obardieresiscyr obreve ocircumflex ocyr odieresis odieresiscyr ograve oharmn ohungarumlaut omacron omicron omicrontonos oslash otilde theta];
+@P = [Ercyr Ertickcyr P Rho ercyr ertickcyr p rho];
+@Q = [Q Qacyr q qacyr];
+@R = [R Racute Rcaron Rcommaaccent r racute rcaron rcommaaccent];
+@S = [Dzecyr S Sacute Scaron Scedilla Scircumflex Scommaaccent Tiwnarmn dzecyr s sacute scaron scedilla scircumflex scommaaccent tiwnarmn];
+@T = [T Tau Tcaron Tcedilla Tcommaaccent Tecyr Tetailcyr t tau tcaron tcedilla tcommaaccent tecyr tetailcyr];
+@U = [U Uacute Ubreve Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring Utilde u uacute ubreve ucircumflex udieresis ugrave uhungarumlaut umacron uogonek uring utilde];
+@V = [V u10C1F v];
+@W = [W Wacute Wcircumflex Wdieresis Wecyr Wgrave w wacute wcircumflex wdieresis wecyr wgrave];
+@X = [Chi Hacyr X chi hacyr u10C13 x];
+@Y = [Uacutedblcyr Ucyr Udieresiscyr Umacroncyr Upsilon Upsilondieresis Ushortcyr Y Yacute Ycircumflex Ydieresis Ygrave uacutedblcyr ucyr udieresiscyr umacroncyr upsilon upsilondieresis upsilondieresistonos ushortcyr y yacute ycircumflex ydieresis ygrave];
+@Z = [Z Zacute Zcaron Zdotaccent Zeta Zstroke z zacute zcaron zdotaccent zeta zstroke];
+@Becyr = [Becyr becyr];
+@Gecyr = [Gamma Gecyr Getailcyr Geupcyr Gjecyr gamma gecyr getailcyr geupcyr gjecyr];
+@Decyr = [Decyr decyr];
+@Zhecyr = [Zhebrevecyr Zhecyr Zhedieresiscyr zhebrevecyr zhecyr zhedieresiscyr];
+@Zecyr = [Zecyr Zedieresiscyr Zetailcyr zecyr zedieresiscyr zetailcyr];
+@Elcyr = [Elcyr Lambda elcyr lambda];
+@Efcyr = [Efcyr Phi Piwrarmn efcyr phi piwrarmn];
+@Tsecyr = [Ensharptailcyr Entailcyr Ndescender Petailcyr Tsecyr ensharptailcyr entailcyr ndescender petailcyr tsecyr];
+@Checyr = [Checyr Chedieresiscyr Chekhakascyr Chevertcyr checyr chedieresiscyr chekhakascyr chevertcyr];
+@Shacyr = [Shacyr shacyr];
+@Shchacyr = [Shchacyr shchacyr];
+@Hardcyr = [Hardcyr hardcyr];
+@Ylongcyr = [Ylongcyr Ylongdieresiscyr ylongcyr ylongdieresiscyr];
+@Softcyr = [Softcyr softcyr];
+@Ereversedcyr = [Ereversedcyr Ereverseddieresiscyr ereversedcyr ereverseddieresiscyr];
+@Yucyr = [Yucyr yucyr];
+@Yacyr = [Yacyr yacyr];
+@Schwa = [Schwa Schwacyr Schwadieresiscyr schwa schwacyr schwadieresiscyr];
+@Gestrokecyr = [Gestrokecyr gestrokecyr];
+@Ustraightcyr = [Upsilon.ss05 Upsilondieresis.ss05 Ustraightcyr Y.ss05 Yacute.ss05 Ycircumflex.ss05 Ydieresis.ss05 Ygrave.ss05 upsilon.ss05 upsilondieresis.ss05 upsilondieresistonos.ss05 ustraightcyr y.ss05 yacute.ss05 ycircumflex.ss05 ydieresis.ss05 ygrave.ss05];
+@Katailcyr = [Katailcyr katailcyr];
+@Shhacyr = [Shhacyr shhacyr];
+@Hbar = [Hbar hbar];
+@Ljecyr = [Ljecyr ljecyr];
+@Njecyr = [Njecyr njecyr];
+@Enmiddlehookcyr = [Enmiddlehookcyr enmiddlehookcyr];
+@Elmiddlehookcyr = [Elmiddlehookcyr elmiddlehookcyr];
+@Elsharptailcyr = [Elhookcyr Elsharptailcyr elhookcyr elsharptailcyr];
+@Ishortsharptailcyr = [Ishortsharptailcyr ishortsharptailcyr];
+@Njekomicyr = [Njekomicyr njekomicyr];
+@Ljekomicyr = [Ljekomicyr ljekomicyr];
+@AE = [AE Aiecyr ae aiecyr];
+@OE = [OE oe];
+@Gehookcyr = [Gehookcyr gehookcyr];
+@Djecyr = [Djecyr djecyr];
+@Tshecyr = [Tshecyr tshecyr];
+@Oi = [Oi oi];
+@Reversedzecyr = [Reversedzecyr reversedzecyr];
+@Elcyr.ss01 = [Elcyr.ss01 elcyr.ss01];
+@Decyr.ss01 = [Decyr.ss01 decyr.ss01];
+@Cheabkhcyr = [Cheabkhcyr Cheabkhtailcyr cheabkhcyr cheabkhtailcyr];
+@Dekomicyr = [Dekomicyr dekomicyr];
+@Djekomicyr = [Djekomicyr djekomicyr];
+@Emsharptailcyr = [Emsharptailcyr emsharptailcyr];
+@Kahookcyr = [Kahookcyr kahookcyr];
+@Kastrokecyr = [Kastrokecyr kastrokecyr];
+@Xatailcyr = [Xatailcyr xatailcyr];
+@Kabashkcyr = [Kabashkcyr kabashkcyr];
+@Zhetailcyr = [Zhetailcyr zhetailcyr];
+@Zjekomicyr = [Zjekomicyr zjekomicyr];
+@Dzjekomicyr = [Dzjekomicyr dzjekomicyr];
+@Tbar = [Tbar tbar];
+@Enhookleftcyr = [Enhookleftcyr enhookleftcyr];
+@Lslash = [Lslash lslash];
+@Tjekomicyr = [Tjekomicyr tjekomicyr];
+@Lhacyr = [Lhacyr lhacyr];
+@Dzzhecyr = [Dzzhecyr dzzhecyr];
+@Engecyr = [Engecyr engecyr];
+@Dchecyr = [Dchecyr dchecyr];
+@Rhacyr = [Rhacyr rhacyr];
+@Dzeabkhcyr = [Dzeabkhcyr dzeabkhcyr];
+@Shhatailcyr = [Shhatailcyr shhatailcyr];
+@Eltailcyr = [Eltailcyr eltailcyr];
+@Yaecyr = [Yaecyr yaecyr];
+@Haabkhcyr = [Haabkhcyr haabkhcyr];
+@Pehookcyr = [Pehookcyr pehookcyr];
+@Chetailcyr = [Chetailcyr chetailcyr];
+@Tetsecyr = [Tetsecyr tetsecyr];
+@Semisoftcyr = [Semisoftcyr semisoftcyr];
+@Dzhecyr = [Dzhecyr dzhecyr];
+@Jecyr = [Jecyr jecyr];
+@Delta = [Delta delta increment];
+@Thorn = [Thorn thorn];
+@eth = [Dcroat Eth dcroat eth];
+@Yukrcyr = [Iotadieresis Yukrcyr idieresis iotadieresis iotadieresistonos yukrcyr];
+@E.ss03 = [E.ss03 Eacute.ss03 Ebreve.ss03 Ecaron.ss03 Ecircumflex.ss03 Edieresis.ss03 Edotaccent.ss03 Egrave.ss03 Emacron.ss03 Eogonek.ss03 Epsilon.ss03 Iebrevecyr.ss03 Iecyr.ss03 Iegravecyr.ss03 Iocyr.ss03 e.ss03 eacute.ss03 ebreve.ss03 ecaron.ss03 ecircumflex.ss03 edieresis.ss03 edotaccent.ss03 egrave.ss03 emacron.ss03 eogonek.ss03 epsilon.ss03 iebrevecyr.ss03 iecyr.ss03 iegravecyr.ss03 iocyr.ss03];
+@Upsilontonos.ss05 = [Upsilontonos.ss05 upsilontonos.ss05];
+@Epsilontonos.ss03 = [Epsilontonos Epsilontonos.ss03 epsilontonos epsilontonos.ss03];
+@Y.ss04 = [Uacutedblcyr.ss04 Ucyr.ss04 Umacroncyr.ss04 Ushortcyr.ss04 Y.ss04 Yacute.ss04 Ycircumflex.ss04 Ydieresis.ss04 Ygrave.ss04 uacutedblcyr.ss04 ucyr.ss04 umacroncyr.ss04 ushortcyr.ss04 y.ss04 yacute.ss04 ycircumflex.ss04 ydieresis.ss04 ygrave.ss04];
+@Omega = [Omega omega];
+@Etatonos = [Etatonos etatonos];
+@Iotatonos = [Iotatonos iotatonos];
+@Upsilontonos = [Upsilontonos upsilontonos];
+@Xi = [Xi xi];
+@Sigma = [Sigma sigma sigmafinal];
+@Psi = [Psi psi];
+@bitikcircle = [u10C17 u10C26 u10C27];
+@bitikV = [u10C10 u10C32_zerowidthjoiner_u10C03];
+@Aybarmn = [Aybarmn aybarmn];
+@Benarmn = [Benarmn benarmn];
+@Gimarmn = [Gimarmn gimarmn];
+@Daarmn = [Daarmn daarmn];
+@Echarmn = [Echarmn echarmn];
+@Zaarmn = [Zaarmn zaarmn];
+@Eharmn = [Eharmn eharmn];
+@Etarmn = [Etarmn etarmn];
+@Toarmn = [Toarmn toarmn];
+@Zhearmn = [Zhearmn zhearmn];
+@Iniarmn = [Iniarmn iniarmn];
+@Liwnarmn = [Liwnarmn liwnarmn];
+@Xeharmn = [Xeharmn xeharmn];
+@Caarmn = [Caarmn caarmn];
+@Kenarmn = [Kenarmn kenarmn];
+@Hoarmn = [Hoarmn hoarmn];
+@Jaarmn = [Jaarmn jaarmn];
+@Ghadarmn = [Ghadarmn ghadarmn];
+@Cheharmn = [Cheharmn cheharmn];
+@Menarmn = [Menarmn menarmn];
+@Yiarmn = [Yiarmn yiarmn];
+@Nowarmn = [Nowarmn nowarmn];
+@Shaarmn = [Shaarmn shaarmn];
+@Voarmn = [Voarmn voarmn];
+@Chaarmn = [Chaarmn chaarmn];
+@Peharmn = [Peharmn peharmn];
+@Jheharmn = [Jheharmn jheharmn];
+@Raarmn = [Raarmn raarmn];
+@Vewarmn = [Vewarmn vewarmn];
+@Reharmn = [Reharmn reharmn];
+@Coarmn = [Coarmn coarmn];
+@Keharmn = [Keharmn keharmn];
+@Feharmn = [Feharmn feharmn];
+@U.ss06 = [Seharmn U.ss06 Uacute.ss06 Ubreve.ss06 Ucircumflex.ss06 Udieresis.ss06 Ugrave.ss06 Uhungarumlaut.ss06 Umacron.ss06 Uogonek.ss06 Uring.ss06 Utilde.ss06 seharmn u.ss06 uacute.ss06 ubreve.ss06 ucircumflex.ss06 udieresis.ss06 ugrave.ss06 uhungarumlaut.ss06 umacron.ss06 uogonek.ss06 uring.ss06 utilde.ss06];
+@Yiwnarmn = [Yiwnarmn yiwnarmn];
+@Yiwnarmn.ss09 = [Yiwnarmn.ss09 yiwnarmn.ss09];
+@Zaarmn.ss10 = [Zaarmn.ss10 zaarmn.ss10];
+@Jaarmn.ss10 = [Jaarmn.ss10 jaarmn.ss10];
+@Cheharmn.ss10 = [Cheharmn.ss10 cheharmn.ss10];
+@Jheharmn.ss10 = [Jheharmn.ss10 jheharmn.ss10];
+@Alphatonos = [Alphatonos alphatonos];
+@Omegatonos = [Omegatonos omegatonos];
+@hyphenarmn = [hyphen hyphenarmn];
+@Ylongcyr.ss11 = [Ylongcyr.ss11 Ylongdieresiscyr.ss11 ylongcyr.ss11 ylongdieresiscyr.ss11];
+@Ustraightstrokecyr = [Ustraightstrokecyr ustraightstrokecyr];
+@multiple_punctuation-runr = [colon.ss12 multiple_punctuation-runr];
+@single_punctuation-runr = [bullet.ss12 periodcentered.ss12 single_punctuation-runr];
+#/< kernclasses
+#/< classes
+
+###
+# OpenType Layout feature definitions
+# Format: Adobe FDK for OpenType (AFDKO) version 2.5
+# Generated on: 2025-9-22 0:1
+# Generated by: FontLab 8.0.0
+# Font path: C:/Users/abayb/Desktop/QARIP/111111111/QR BUBBLE SANS/BUBBLE SANS/BUBBLE SANS 2025 AUTUMN UPDATE/Final/Bubble Sans Autumn 2025 - Clean.vfc
+# Font PostScript name: BubbleSans-Regular
+# Font copyright: Copyright 2025 The Bubble Sans Project Authors (https://github.com/abayemes/bubblesans)
+#
+# Totals:
+# Languagesystems: 9
+# GSUB lookups: 23
+# GSUB features: 18 (aalt, case, dlig, frac, hist, liga, locl, ordn, salt, ss01, ss02, ss03, ss04, ss05, ss06, ss07, ss08, sups)
+# GPOS lookups: 1
+# GPOS features: 1 (kern)
+
+#
+# Languagesystem definitions
+#
+
+languagesystem DFLT dflt; # Default default
+languagesystem latn dflt; # Latin default
+languagesystem latn CAT ; # Latin Catalan
+languagesystem latn MOL ; # Latin Moldavian
+languagesystem latn ROM ; # Latin Romanian
+languagesystem armn dflt; # Armenian default
+languagesystem cyrl dflt; # Cyrillic default
+languagesystem grek dflt; # Greek default
+languagesystem orkh dflt; # Old Turkic, Orkhon Runic default
+
+#
+# Lookup definitions
+#
+
+
+#
+# Feature definitions
+#
+feature aalt useExtension {
+# GSUB feature: Access All Alternates
+# Lookups: 2
+
+  sub E by E.ss03;
+  sub I by I.ss02;
+  sub U by U.ss06;
+  sub e by e.ss03;
+  sub i by i.ss02;
+  sub s by longs;
+  sub u by u.ss06;
+  sub one by onesuperior;
+  sub two by twosuperior;
+  sub three by threesuperior;
+  sub Decyr by Decyr.ss01;
+  sub Iecyr by Iecyr.ss03;
+  sub Iocyr by Iocyr.ss03;
+  sub Elcyr by Elcyr.ss01;
+  sub Ucyr by Ucyr.ss04;
+  sub Ushortcyr by Ushortcyr.ss04;
+  sub ampersand by ampersand.ss08;
+  sub braceleft by braceleft.ss07;
+  sub braceright by braceright.ss07;
+  sub periodcentered by periodcentered.loclCAT;
+  sub dotlessi by dotlessi.ss02;
+  sub Egrave by Egrave.ss03;
+  sub Eacute by Eacute.ss03;
+  sub Ecircumflex by Ecircumflex.ss03;
+  sub Edieresis by Edieresis.ss03;
+  sub Ugrave by Ugrave.ss06;
+  sub Uacute by Uacute.ss06;
+  sub Ucircumflex by Ucircumflex.ss06;
+  sub Udieresis by Udieresis.ss06;
+  sub egrave by egrave.ss03;
+  sub eacute by eacute.ss03;
+  sub ecircumflex by ecircumflex.ss03;
+  sub edieresis by edieresis.ss03;
+  sub ugrave by ugrave.ss06;
+  sub uacute by uacute.ss06;
+  sub ucircumflex by ucircumflex.ss06;
+  sub udieresis by udieresis.ss06;
+  sub Emacron by Emacron.ss03;
+  sub emacron by emacron.ss03;
+  sub Ebreve by Ebreve.ss03;
+  sub ebreve by ebreve.ss03;
+  sub Edotaccent by Edotaccent.ss03;
+  sub edotaccent by edotaccent.ss03;
+  sub Eogonek by Eogonek.ss03;
+  sub eogonek by eogonek.ss03;
+  sub Ecaron by Ecaron.ss03;
+  sub ecaron by ecaron.ss03;
+  sub Idotaccent by Idotaccent.ss02;
+  sub Scedilla by Scommaaccent;
+  sub scedilla by scommaaccent;
+  sub Tcedilla by Tcommaaccent;
+  sub tcedilla by tcommaaccent;
+  sub Utilde by Utilde.ss06;
+  sub utilde by utilde.ss06;
+  sub Umacron by Umacron.ss06;
+  sub umacron by umacron.ss06;
+  sub Ubreve by Ubreve.ss06;
+  sub ubreve by ubreve.ss06;
+  sub Uring by Uring.ss06;
+  sub uring by uring.ss06;
+  sub Uhungarumlaut by Uhungarumlaut.ss06;
+  sub uhungarumlaut by uhungarumlaut.ss06;
+  sub Uogonek by Uogonek.ss06;
+  sub uogonek by uogonek.ss06;
+  sub decyr by decyr.ss01;
+  sub iecyr by iecyr.ss03;
+  sub elcyr by elcyr.ss01;
+  sub ucyr by ucyr.ss04;
+  sub iocyr by iocyr.ss03;
+  sub ushortcyr by ushortcyr.ss04;
+  sub Iebrevecyr by Iebrevecyr.ss03;
+  sub iebrevecyr by iebrevecyr.ss03;
+  sub Iegravecyr by Iegravecyr.ss03;
+  sub iegravecyr by iegravecyr.ss03;
+  sub Umacroncyr by Umacroncyr.ss04;
+  sub umacroncyr by umacroncyr.ss04;
+  sub Uacutedblcyr by Uacutedblcyr.ss04;
+  sub uacutedblcyr by uacutedblcyr.ss04;
+  sub Ygrave by Ygrave.ss05;
+  sub ygrave by ygrave.ss05;
+  sub periodcentered.loclCAT by periodcentered.loclCAT.case;
+  sub tonos by tonos.case;
+  sub Epsilontonos by Epsilontonos.ss03;
+  sub Upsilontonos by Upsilontonos.ss05;
+  sub Epsilon by Epsilon.ss03;
+  sub Upsilon by Upsilon.ss05;
+  sub Upsilondieresis by Upsilondieresis.ss05;
+  sub epsilontonos by epsilontonos.ss03;
+  sub upsilondieresistonos by upsilondieresistonos.ss05;
+  sub epsilon by epsilon.ss03;
+  sub upsilon by upsilon.ss05;
+  sub upsilondieresis by upsilondieresis.ss05;
+  sub upsilontonos by upsilontonos.ss05;
+  sub Y from [Y.ss04 Y.ss05];
+  sub y from [y.ss04 y.ss05];
+  sub Ydieresis from [Ydieresis.ss04 Ydieresis.ss05];
+  sub Yacute from [Yacute.ss04 Yacute.ss05];
+  sub yacute from [yacute.ss04 yacute.ss05];
+  sub ydieresis from [ydieresis.ss04 ydieresis.ss05];
+  sub Ycircumflex from [Ycircumflex.ss04 Ycircumflex.ss05];
+  sub ycircumflex from [ycircumflex.ss04 ycircumflex.ss05];
+} aalt;
+feature salt {
+# GSUB feature: Stylistic Alternates
+# Lookups: 1
+
+  sub Y from [Y.ss04 Y.ss05];
+  sub E from [E.ss03];
+  sub I from [I.ss02];
+  sub U from [U.ss06];
+  sub e from [e.ss03];
+  sub i from [i.ss02];
+  sub u from [u.ss06];
+  sub y from [y.ss04 y.ss05];
+  sub Decyr from [Decyr.ss01];
+  sub Iecyr from [Iecyr.ss03];
+  sub Iocyr from [Iocyr.ss03];
+  sub Elcyr from [Elcyr.ss01];
+  sub Ucyr from [Ucyr.ss04];
+  sub Ushortcyr from [Ushortcyr.ss04];
+  sub ampersand from [ampersand.ss08];
+  sub braceleft from [braceleft.ss07];
+  sub braceright from [braceright.ss07];
+  sub dotlessi from [dotlessi.ss02];
+  sub Egrave from [Egrave.ss03];
+  sub Eacute from [Eacute.ss03];
+  sub Ecircumflex from [Ecircumflex.ss03];
+  sub Edieresis from [Edieresis.ss03];
+  sub Ugrave from [Ugrave.ss06];
+  sub Uacute from [Uacute.ss06];
+  sub Ucircumflex from [Ucircumflex.ss06];
+  sub Udieresis from [Udieresis.ss06];
+  sub Ydieresis from [Ydieresis.ss04 Ydieresis.ss05];
+  sub Yacute from [Yacute.ss04 Yacute.ss05];
+  sub egrave from [egrave.ss03];
+  sub eacute from [eacute.ss03];
+  sub ecircumflex from [ecircumflex.ss03];
+  sub edieresis from [edieresis.ss03];
+  sub ugrave from [ugrave.ss06];
+  sub uacute from [uacute.ss06];
+  sub ucircumflex from [ucircumflex.ss06];
+  sub udieresis from [udieresis.ss06];
+  sub yacute from [yacute.ss04 yacute.ss05];
+  sub ydieresis from [ydieresis.ss04 ydieresis.ss05];
+  sub Emacron from [Emacron.ss03];
+  sub emacron from [emacron.ss03];
+  sub Ebreve from [Ebreve.ss03];
+  sub ebreve from [ebreve.ss03];
+  sub Edotaccent from [Edotaccent.ss03];
+  sub edotaccent from [edotaccent.ss03];
+  sub Eogonek from [Eogonek.ss03];
+  sub eogonek from [eogonek.ss03];
+  sub Ecaron from [Ecaron.ss03];
+  sub ecaron from [ecaron.ss03];
+  sub Idotaccent from [Idotaccent.ss02];
+  sub Utilde from [Utilde.ss06];
+  sub utilde from [utilde.ss06];
+  sub Umacron from [Umacron.ss06];
+  sub umacron from [umacron.ss06];
+  sub Ubreve from [Ubreve.ss06];
+  sub ubreve from [ubreve.ss06];
+  sub Uring from [Uring.ss06];
+  sub uring from [uring.ss06];
+  sub Uhungarumlaut from [Uhungarumlaut.ss06];
+  sub uhungarumlaut from [uhungarumlaut.ss06];
+  sub Uogonek from [Uogonek.ss06];
+  sub uogonek from [uogonek.ss06];
+  sub Ycircumflex from [Ycircumflex.ss04 Ycircumflex.ss05];
+  sub ycircumflex from [ycircumflex.ss04 ycircumflex.ss05];
+  sub decyr from [decyr.ss01];
+  sub iecyr from [iecyr.ss03];
+  sub elcyr from [elcyr.ss01];
+  sub ucyr from [ucyr.ss04];
+  sub iocyr from [iocyr.ss03];
+  sub ushortcyr from [ushortcyr.ss04];
+  sub Iebrevecyr from [Iebrevecyr.ss03];
+  sub iebrevecyr from [iebrevecyr.ss03];
+  sub Iegravecyr from [Iegravecyr.ss03];
+  sub iegravecyr from [iegravecyr.ss03];
+  sub Umacroncyr from [Umacroncyr.ss04];
+  sub umacroncyr from [umacroncyr.ss04];
+  sub Uacutedblcyr from [Uacutedblcyr.ss04];
+  sub uacutedblcyr from [uacutedblcyr.ss04];
+  sub Ygrave from [Ygrave.ss05];
+  sub ygrave from [ygrave.ss05];
+  sub Epsilontonos from [Epsilontonos.ss03];
+  sub Upsilontonos from [Upsilontonos.ss05];
+  sub Epsilon from [Epsilon.ss03];
+  sub Upsilon from [Upsilon.ss05];
+  sub Upsilondieresis from [Upsilondieresis.ss05];
+  sub epsilontonos from [epsilontonos.ss03];
+  sub upsilondieresistonos from [upsilondieresistonos.ss05];
+  sub epsilon from [epsilon.ss03];
+  sub upsilon from [upsilon.ss05];
+  sub upsilondieresis from [upsilondieresis.ss05];
+  sub upsilontonos from [upsilontonos.ss05];
+
+} salt;
+feature ss01 {
+# GSUB feature: Stylistic Set 1
+# Lookups: 1
+
+  featureNames {
+    name "Alt. cyrillic De, El";
+  };
+
+  sub Decyr by Decyr.ss01;
+  sub Elcyr by Elcyr.ss01;
+  sub decyr by decyr.ss01;
+  sub elcyr by elcyr.ss01;
+
+} ss01;
+feature locl {
+# GSUB feature: Localized Forms
+# Lookups: 3
+
+  script latn; # Latin
+    language MOL ; # Moldavian
+    sub Scedilla by Scommaaccent;
+    sub scedilla by scommaaccent;
+    sub Tcedilla by Tcommaaccent;
+    sub tcedilla by tcommaaccent;
+
+    language ROM ; # Romanian
+    sub Scedilla by Scommaaccent;
+    sub scedilla by scommaaccent;
+    sub Tcedilla by Tcommaaccent;
+    sub tcedilla by tcommaaccent;
+
+    language CAT ; # Catalan
+    sub periodcentered by periodcentered.loclCAT;
+
+
+} locl;
+feature sups {
+# GSUB feature: Superscript
+# Lookups: 1
+
+  sub one by onesuperior;
+  sub two by twosuperior;
+  sub three by threesuperior;
+
+} sups;
+feature frac {
+# GSUB feature: Fractions
+# Lookups: 1
+
+  sub one slash two by onehalf;
+  sub one slash four by onequarter;
+  sub one fraction two by onehalf;
+  sub one fraction four by onequarter;
+  sub three slash four by threequarters;
+  sub three fraction four by threequarters;
+
+} frac;
+feature ordn {
+# GSUB feature: Ordinals
+# Lookups: 2
+
+  sub @ordn [A a]' by [ordfeminine ordfeminine];
+  sub @ordn [O o]' by [ordmasculine ordmasculine];
+  sub N o period by numero;
+
+} ordn;
+feature ss02 {
+# GSUB feature: Stylistic Set 2
+# Lookups: 1
+
+  featureNames {
+    name "Dotless WithDot I";
+  };
+
+  sub I by I.ss02;
+  sub i by i.ss02;
+  sub dotlessi by dotlessi.ss02;
+  sub Idotaccent by Idotaccent.ss02;
+
+} ss02;
+feature liga {
+# GSUB feature: Standard Ligatures
+# Lookups: 1
+
+  sub f f by f_f;
+  sub f i by fi;
+  sub f l by fl;
+
+} liga;
+feature hist {
+# GSUB feature: Historical Forms
+# Lookups: 1
+
+  sub s by longs;
+
+} hist;
+feature ss03 {
+# GSUB feature: Stylistic Set 3
+# Lookups: 1
+
+  featureNames {
+    name "Alt. Ee";
+  };
+
+  sub E by E.ss03;
+  sub e by e.ss03;
+  sub Iecyr by Iecyr.ss03;
+  sub Iocyr by Iocyr.ss03;
+  sub Egrave by Egrave.ss03;
+  sub Eacute by Eacute.ss03;
+  sub Ecircumflex by Ecircumflex.ss03;
+  sub Edieresis by Edieresis.ss03;
+  sub egrave by egrave.ss03;
+  sub eacute by eacute.ss03;
+  sub ecircumflex by ecircumflex.ss03;
+  sub edieresis by edieresis.ss03;
+  sub Emacron by Emacron.ss03;
+  sub emacron by emacron.ss03;
+  sub Ebreve by Ebreve.ss03;
+  sub ebreve by ebreve.ss03;
+  sub Edotaccent by Edotaccent.ss03;
+  sub edotaccent by edotaccent.ss03;
+  sub Eogonek by Eogonek.ss03;
+  sub eogonek by eogonek.ss03;
+  sub Ecaron by Ecaron.ss03;
+  sub ecaron by ecaron.ss03;
+  sub iecyr by iecyr.ss03;
+  sub iocyr by iocyr.ss03;
+  sub Iebrevecyr by Iebrevecyr.ss03;
+  sub iebrevecyr by iebrevecyr.ss03;
+  sub Iegravecyr by Iegravecyr.ss03;
+  sub iegravecyr by iegravecyr.ss03;
+  sub Epsilontonos by Epsilontonos.ss03;
+  sub Epsilon by Epsilon.ss03;
+  sub epsilontonos by epsilontonos.ss03;
+  sub epsilon by epsilon.ss03;
+
+} ss03;
+feature case {
+# GSUB feature: Case-Sensitive Forms
+# Lookups: 1
+
+  sub periodcentered.loclCAT by periodcentered.loclCAT.case;
+  sub tonos by tonos.case;
+
+} case;
+feature ss04 {
+# GSUB feature: Stylistic Set 4
+# Lookups: 1
+
+  featureNames {
+    name "Alt. Square Yy";
+  };
+
+  sub Y by Y.ss04;
+  sub y by y.ss04;
+  sub Ucyr by Ucyr.ss04;
+  sub Ushortcyr by Ushortcyr.ss04;
+  sub Ydieresis by Ydieresis.ss04;
+  sub Yacute by Yacute.ss04;
+  sub yacute by yacute.ss04;
+  sub ydieresis by ydieresis.ss04;
+  sub Ycircumflex by Ycircumflex.ss04;
+  sub ycircumflex by ycircumflex.ss04;
+  sub ucyr by ucyr.ss04;
+  sub ushortcyr by ushortcyr.ss04;
+  sub Umacroncyr by Umacroncyr.ss04;
+  sub umacroncyr by umacroncyr.ss04;
+  sub Uacutedblcyr by Uacutedblcyr.ss04;
+  sub uacutedblcyr by uacutedblcyr.ss04;
+
+} ss04;
+feature ss05 {
+# GSUB feature: Stylistic Set 5
+# Lookups: 1
+
+  featureNames {
+    name "Alt. Triangle Yy";
+  };
+
+  sub Y by Y.ss05;
+  sub y by y.ss05;
+  sub Ydieresis by Ydieresis.ss05;
+  sub Yacute by Yacute.ss05;
+  sub yacute by yacute.ss05;
+  sub ydieresis by ydieresis.ss05;
+  sub Ycircumflex by Ycircumflex.ss05;
+  sub ycircumflex by ycircumflex.ss05;
+  sub Ygrave by Ygrave.ss05;
+  sub ygrave by ygrave.ss05;
+  sub Upsilontonos by Upsilontonos.ss05;
+  sub Upsilon by Upsilon.ss05;
+  sub Upsilondieresis by Upsilondieresis.ss05;
+  sub upsilondieresistonos by upsilondieresistonos.ss05;
+  sub upsilon by upsilon.ss05;
+  sub upsilondieresis by upsilondieresis.ss05;
+  sub upsilontonos by upsilontonos.ss05;
+
+} ss05;
+feature ss06 {
+# GSUB feature: Stylistic Set 6
+# Lookups: 1
+
+  featureNames {
+    name "Alt. Uu";
+  };
+
+  sub U by U.ss06;
+  sub u by u.ss06;
+  sub Ugrave by Ugrave.ss06;
+  sub Uacute by Uacute.ss06;
+  sub Ucircumflex by Ucircumflex.ss06;
+  sub Udieresis by Udieresis.ss06;
+  sub ugrave by ugrave.ss06;
+  sub uacute by uacute.ss06;
+  sub ucircumflex by ucircumflex.ss06;
+  sub udieresis by udieresis.ss06;
+  sub Utilde by Utilde.ss06;
+  sub utilde by utilde.ss06;
+  sub Umacron by Umacron.ss06;
+  sub umacron by umacron.ss06;
+  sub Ubreve by Ubreve.ss06;
+  sub ubreve by ubreve.ss06;
+  sub Uring by Uring.ss06;
+  sub uring by uring.ss06;
+  sub Uhungarumlaut by Uhungarumlaut.ss06;
+  sub uhungarumlaut by uhungarumlaut.ss06;
+  sub Uogonek by Uogonek.ss06;
+  sub uogonek by uogonek.ss06;
+
+} ss06;
+feature ss07 {
+# GSUB feature: Stylistic Set 7
+# Lookups: 1
+
+  featureNames {
+    name "Alt. Braces";
+  };
+
+  sub braceleft by braceleft.ss07;
+  sub braceright by braceright.ss07;
+
+} ss07;
+feature ss08 {
+# GSUB feature: Stylistic Set 8
+# Lookups: 1
+
+  featureNames {
+    name "Alt. Ampersand";
+  };
+
+  sub ampersand by ampersand.ss08;
+
+} ss08;
+feature dlig {
+# GSUB feature: Discretionary Ligatures
+# Lookups: 1
+
+  sub exclam period period by exclam_period_period;
+  sub question period period by question_period_period;
+
+} dlig;
+feature mark {
+# GPOS feature : Mark Positioning
+    markClass tilde <anchor 234 610> @top;
+    markClass macron <anchor 224 670> @top;
+    markClass breve <anchor 235 780> @top;
+    markClass dotaccent <anchor 100 750> @top;
+    markClass ring <anchor 184 757> @top;
+    markClass hungarumlaut <anchor 150 750> @top;
+    markClass ogonek <anchor 200 0> @bottom;
+    markClass caron <anchor 220 750> @top;
+    markClass grave <anchor 238 750> @top;
+    markClass circumflex <anchor 239 703> @top;
+    markClass dieresis <anchor 211 750> @top;
+    markClass acute <anchor 149 750> @top;
+    markClass cedilla <anchor 143 0> @bottom;
+    markClass commaaccentcomb <anchor 91 0> @bottom;
+    markClass brevecomb <anchor 235 780> @top;
+    markClass tonos <anchor 142 750> @top;
+    markClass tonos.case <anchor 143 750> @top;
+    markClass tildecomb <anchor 234 610> @top;
+    markClass macroncomb <anchor 224 670> @top;
+    markClass dotaccentcomb <anchor 100 750> @top;
+    markClass ringcomb <anchor 184 757> @top;
+    markClass hungarumlautcomb <anchor 150 750> @top;
+    markClass ogonekcomb <anchor 200 0> @bottom;
+    markClass caroncomb <anchor 220 750> @top;
+    markClass gravecomb <anchor 238 750> @top;
+    markClass circumflexcomb <anchor 239 703> @top;
+    markClass dieresiscomb <anchor 211 750> @top;
+    markClass acutecomb <anchor 149 750> @top;
+    markClass cedillacomb <anchor 143 0> @bottom;
+
+  lookup markLTR {
+      pos base A
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base B
+          <anchor 299 0> mark @bottom
+          <anchor 299 750> mark @top;
+      pos base C
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base D
+          <anchor 356 0> mark @bottom
+          <anchor 356 750> mark @top;
+      pos base E
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base F
+          <anchor 307 0> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base G
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base H
+          <anchor 319 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base I
+          <anchor 263 0> mark @bottom
+          <anchor 261 750> mark @top;
+      pos base J
+          <anchor 297 0> mark @bottom
+          <anchor 367 750> mark @top;
+      pos base K
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base L
+          <anchor 279 0> mark @bottom
+          <anchor 174 750> mark @top;
+      pos base M
+          <anchor 400 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base N
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base O
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base P
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base Q
+          <anchor 370 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base R
+          <anchor 288 40> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base S
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base T
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base U
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base V
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base W
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base X
+          <anchor 303 0> mark @bottom
+          <anchor 293 750> mark @top;
+      pos base Y
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Z
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base a
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base b
+          <anchor 299 0> mark @bottom
+          <anchor 299 750> mark @top;
+      pos base c
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base d
+          <anchor 356 0> mark @bottom
+          <anchor 356 750> mark @top;
+      pos base e
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base f
+          <anchor 307 0> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base g
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base h
+          <anchor 319 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base i
+          <anchor 142 0> mark @bottom
+          <anchor 172 790> mark @top;
+      pos base j
+          <anchor 297 0> mark @bottom
+          <anchor 367 750> mark @top;
+      pos base k
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base l
+          <anchor 279 0> mark @bottom
+          <anchor 174 750> mark @top;
+      pos base m
+          <anchor 400 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base n
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base o
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base p
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base q
+          <anchor 370 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base r
+          <anchor 288 40> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base s
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base t
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base u
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base v
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base w
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base x
+          <anchor 303 0> mark @bottom
+          <anchor 293 750> mark @top;
+      pos base y
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base z
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base Acyr
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Vecyr
+          <anchor 299 0> mark @bottom
+          <anchor 299 750> mark @top;
+      pos base Iecyr
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Zhecyr
+          <anchor 454 0> mark @bottom
+          <anchor 444 750> mark @top;
+      pos base Zecyr
+          <anchor 281 0> mark @bottom
+          <anchor 303 750> mark @top;
+      pos base Icyr
+          <anchor 301 700> mark @top;
+      pos base Kacyr
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base Emcyr
+          <anchor 400 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base Encyr
+          <anchor 319 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base Ocyr
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Ercyr
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base Escyr
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base Tecyr
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base Ucyr
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Hacyr
+          <anchor 303 0> mark @bottom
+          <anchor 293 750> mark @top;
+      pos base Checyr
+          <anchor 310 750> mark @top;
+      pos base Ylongcyr
+          <anchor 372 730> mark @top;
+      pos base Ereversedcyr
+          <anchor 294 0> mark @bottom
+          <anchor 314 760> mark @top;
+      pos base Dzecyr
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Yukrcyr
+          <anchor 212 0> mark @bottom
+          <anchor 242 790> mark @top;
+      pos base Kjecyr
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base Ushortcyr
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Schwacyr
+          <anchor 327 0> mark @bottom
+          <anchor 307 760> mark @top;
+      pos base Obarcyr
+          <anchor 391 0> mark @bottom
+          <anchor 431 750> mark @top;
+      pos base Atilde
+          <anchor 560 40> mark @bottom;
+      pos base Adieresis
+          <anchor 560 40> mark @bottom;
+      pos base mu
+          <anchor 400 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base fi
+          <anchor 657 0> mark @bottom
+          <anchor 687 790> mark @top;
+      pos base fl
+          <anchor 832 0> mark @bottom
+          <anchor 727 750> mark @top;
+      pos base eth
+          <anchor 417 0> mark @bottom
+          <anchor 417 750> mark @top;
+      pos base Agrave
+          <anchor 560 40> mark @bottom;
+      pos base Aacute
+          <anchor 560 40> mark @bottom;
+      pos base Acircumflex
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Ccedilla
+          <anchor 400 750> mark @top;
+      pos base Eth
+          <anchor 417 0> mark @bottom
+          <anchor 417 750> mark @top;
+      pos base Egrave
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Eacute
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Igrave
+          <anchor 263 0> mark @bottom;
+      pos base Iacute
+          <anchor 263 0> mark @bottom;
+      pos base Lslash
+          <anchor 365 0> mark @bottom
+          <anchor 260 750> mark @top;
+      pos base Ntilde
+          <anchor 290 21> mark @bottom;
+      pos base Ograve
+          <anchor 390 0> mark @bottom;
+      pos base Oacute
+          <anchor 390 0> mark @bottom;
+      pos base Ocircumflex
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Otilde
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Odieresis
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Scaron
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Ugrave
+          <anchor 331 0> mark @bottom;
+      pos base Uacute
+          <anchor 331 0> mark @bottom;
+      pos base Yacute
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Zcaron
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base agrave
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base aacute
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base acircumflex
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base atilde
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base adieresis
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base ccedilla
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base egrave
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base eacute
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base igrave
+          <anchor 202 0> mark @bottom
+          <anchor 232 790> mark @top;
+      pos base iacute
+          <anchor 142 0> mark @bottom
+          <anchor 172 790> mark @top;
+      pos base icircumflex
+          <anchor 202 0> mark @bottom
+          <anchor 232 790> mark @top;
+      pos base idieresis
+          <anchor 212 0> mark @bottom
+          <anchor 242 790> mark @top;
+      pos base lslash
+          <anchor 365 0> mark @bottom
+          <anchor 260 750> mark @top;
+      pos base ntilde
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base ograve
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base oacute
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base ocircumflex
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base otilde
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base odieresis
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base scaron
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base ugrave
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base uacute
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base yacute
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base zcaron
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base Amacron
+          <anchor 560 40> mark @bottom;
+      pos base amacron
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Abreve
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base abreve
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Aogonek
+          <anchor 340 750> mark @top;
+      pos base aogonek
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Cacute
+          <anchor 350 0> mark @bottom;
+      pos base cacute
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base Cdotaccent
+          <anchor 350 0> mark @bottom;
+      pos base cdotaccent
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base Ccaron
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base ccaron
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base Dcaron
+          <anchor 356 0> mark @bottom
+          <anchor 356 750> mark @top;
+      pos base dcaron
+          <anchor 356 0> mark @bottom
+          <anchor 356 750> mark @top;
+      pos base Edotaccent
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base edotaccent
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Eogonek
+          <anchor 307 750> mark @top;
+      pos base eogonek
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Ecaron
+          <anchor 357 10> mark @bottom;
+      pos base ecaron
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Gdotaccent
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base gdotaccent
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base Gcommaaccent
+          <anchor 400 750> mark @top;
+      pos base gcommaaccent
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base itilde
+          <anchor 202 0> mark @bottom
+          <anchor 232 790> mark @top;
+      pos base Imacron
+          <anchor 263 0> mark @bottom
+          <anchor 261 750> mark @top;
+      pos base imacron
+          <anchor 202 0> mark @bottom
+          <anchor 232 790> mark @top;
+      pos base Iogonek
+          <anchor 263 0> mark @bottom
+          <anchor 261 750> mark @top;
+      pos base Idotaccent
+          <anchor 263 0> mark @bottom
+          <anchor 261 750> mark @top;
+      pos base IJ
+          <anchor 800 0> mark @bottom
+          <anchor 870 750> mark @top;
+      pos base ij
+          <anchor 559 0> mark @bottom
+          <anchor 629 750> mark @top;
+      pos base Kcommaaccent
+          <anchor 290 750> mark @top;
+      pos base kcommaaccent
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base Lacute
+          <anchor 279 0> mark @bottom;
+      pos base lacute
+          <anchor 279 0> mark @bottom
+          <anchor 174 750> mark @top;
+      pos base Lcommaaccent
+          <anchor 174 750> mark @top;
+      pos base lcommaaccent
+          <anchor 279 0> mark @bottom
+          <anchor 174 750> mark @top;
+      pos base Lcaron
+          <anchor 279 0> mark @bottom
+          <anchor 174 750> mark @top;
+      pos base lcaron
+          <anchor 279 0> mark @bottom
+          <anchor 174 750> mark @top;
+      pos base Ldot
+          <anchor 279 0> mark @bottom
+          <anchor 174 750> mark @top;
+      pos base ldot
+          <anchor 279 0> mark @bottom
+          <anchor 174 750> mark @top;
+      pos base Nacute
+          <anchor 290 21> mark @bottom;
+      pos base nacute
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base Ncommaaccent
+          <anchor 310 750> mark @top;
+      pos base ncommaaccent
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base Ncaron
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base ncaron
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base napostrophe
+          <anchor 410 21> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Omacron
+          <anchor 390 0> mark @bottom;
+      pos base omacron
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Ohungarumlaut
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base ohungarumlaut
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Racute
+          <anchor 288 40> mark @bottom;
+      pos base racute
+          <anchor 288 40> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base Rcommaaccent
+          <anchor 318 750> mark @top;
+      pos base rcommaaccent
+          <anchor 288 40> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base Rcaron
+          <anchor 288 40> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base rcaron
+          <anchor 288 40> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base Sacute
+          <anchor 300 0> mark @bottom;
+      pos base sacute
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Scedilla
+          <anchor 340 750> mark @top;
+      pos base scedilla
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Tcaron
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base tcaron
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base Utilde
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base utilde
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base Umacron
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base umacron
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base Uring
+          <anchor 331 0> mark @bottom;
+      pos base uring
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base Uhungarumlaut
+          <anchor 331 0> mark @bottom;
+      pos base uhungarumlaut
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base Uogonek
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base uogonek
+          <anchor 331 0> mark @bottom
+          <anchor 341 750> mark @top;
+      pos base Wcircumflex
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base wcircumflex
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base Zacute
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base zacute
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base Zdotaccent
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base zdotaccent
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base Scommaaccent
+          <anchor 340 750> mark @top;
+      pos base scommaaccent
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Tcommaaccent
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base tcommaaccent
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base dotlessj
+          <anchor 297 0> mark @bottom
+          <anchor 367 750> mark @top;
+      pos base pi
+          <anchor 293 0> mark @bottom
+          <anchor 291 750> mark @top;
+      pos base Wgrave
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base wgrave
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base Wacute
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base wacute
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base Wdieresis
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base wdieresis
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base ibreve
+          <anchor 182 0> mark @bottom
+          <anchor 212 790> mark @top;
+      pos base acyr
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base vecyr
+          <anchor 299 0> mark @bottom
+          <anchor 299 750> mark @top;
+      pos base iecyr
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base zhecyr
+          <anchor 454 0> mark @bottom
+          <anchor 444 750> mark @top;
+      pos base zecyr
+          <anchor 281 0> mark @bottom
+          <anchor 303 750> mark @top;
+      pos base icyr
+          <anchor 301 700> mark @top;
+      pos base ishortcyr
+          <anchor 301 700> mark @top;
+      pos base kacyr
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base emcyr
+          <anchor 400 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base encyr
+          <anchor 319 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base ocyr
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base ercyr
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base escyr
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base tecyr
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base ucyr
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base hacyr
+          <anchor 303 0> mark @bottom
+          <anchor 293 750> mark @top;
+      pos base checyr
+          <anchor 310 750> mark @top;
+      pos base ylongcyr
+          <anchor 372 730> mark @top;
+      pos base ereversedcyr
+          <anchor 294 0> mark @bottom
+          <anchor 314 760> mark @top;
+      pos base dzecyr
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base yukrcyr
+          <anchor 212 0> mark @bottom
+          <anchor 242 790> mark @top;
+      pos base kjecyr
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base ushortcyr
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base schwacyr
+          <anchor 327 0> mark @bottom
+          <anchor 307 760> mark @top;
+      pos base obarcyr
+          <anchor 391 0> mark @bottom
+          <anchor 431 750> mark @top;
+      pos base kgreenlandic
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base Abrevecyr
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base abrevecyr
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Adieresiscyr
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base adieresiscyr
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Odieresiscyr
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base odieresiscyr
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Iegravecyr
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base iegravecyr
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base igravecyr
+          <anchor 301 700> mark @top;
+      pos base Qacyr
+          <anchor 370 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base qacyr
+          <anchor 370 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Wecyr
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base wecyr
+          <anchor 387 0> mark @bottom
+          <anchor 397 750> mark @top;
+      pos base Sjekomicyr
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base sjekomicyr
+          <anchor 350 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base imacroncyr
+          <anchor 301 700> mark @top;
+      pos base Obardieresiscyr
+          <anchor 391 0> mark @bottom;
+      pos base obardieresiscyr
+          <anchor 391 0> mark @bottom
+          <anchor 431 750> mark @top;
+      pos base Schwadieresiscyr
+          <anchor 327 0> mark @bottom;
+      pos base schwadieresiscyr
+          <anchor 327 0> mark @bottom
+          <anchor 307 760> mark @top;
+      pos base Umacroncyr
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base umacroncyr
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base ylongdieresiscyr
+          <anchor 372 730> mark @top;
+      pos base Schwa
+          <anchor 327 0> mark @bottom
+          <anchor 307 760> mark @top;
+      pos base schwa
+          <anchor 327 0> mark @bottom
+          <anchor 307 760> mark @top;
+      pos base Uacutedblcyr
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base uacutedblcyr
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base I.ss02
+          <anchor 263 0> mark @bottom
+          <anchor 261 750> mark @top;
+      pos base Idotaccent.ss02
+          <anchor 262 0> mark @bottom
+          <anchor 260 750> mark @top;
+      pos base dotlessi.ss02
+          <anchor 142 0> mark @bottom
+          <anchor 172 790> mark @top;
+      pos base numero
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base Ygrave
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base ygrave
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base E.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base e.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base Egrave.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base Eacute.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base Edotaccent.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base Eogonek.ss03
+          <anchor 300 750> mark @top;
+      pos base Ecaron.ss03
+          <anchor 350 10> mark @bottom;
+      pos base Iecyr.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base iecyr.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base Iegravecyr.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base egrave.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base eacute.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base edotaccent.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base eogonek.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base ecaron.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base iegravecyr.ss03
+          <anchor 350 10> mark @bottom
+          <anchor 300 750> mark @top;
+      pos base Iota
+          <anchor 143 0> mark @bottom
+          <anchor 147 750> mark @top;
+      pos base Alphatonos
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Upsilontonos
+          <anchor 476 0> mark @bottom
+          <anchor 466 750> mark @top;
+      pos base iotadieresistonos
+          <anchor 212 0> mark @bottom
+          <anchor 242 790> mark @top;
+      pos base Alpha
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Beta
+          <anchor 299 0> mark @bottom
+          <anchor 299 750> mark @top;
+      pos base Gamma
+          <anchor 307 0> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Epsilon
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Zeta
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base Eta
+          <anchor 319 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base Theta
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Kappa
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base Lambda
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base Mu
+          <anchor 400 0> mark @bottom
+          <anchor 400 750> mark @top;
+      pos base Nu
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base Xi
+          <anchor 322 0> mark @bottom;
+      pos base Omicron
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base Pi
+          <anchor 293 0> mark @bottom
+          <anchor 291 750> mark @top;
+      pos base Rho
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base Sigma
+          <anchor 302 0> mark @bottom
+          <anchor 312 750> mark @top;
+      pos base Tau
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base Upsilon
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Phi
+          <anchor 1025 0> mark @bottom
+          <anchor 1023 750> mark @top;
+      pos base Chi
+          <anchor 303 0> mark @bottom
+          <anchor 293 750> mark @top;
+      pos base Iotadieresis
+          <anchor 273 0> mark @bottom
+          <anchor 242 790> mark @top;
+      pos base alphatonos
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base alpha
+          <anchor 560 40> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base beta
+          <anchor 299 0> mark @bottom
+          <anchor 299 750> mark @top;
+      pos base gamma
+          <anchor 307 0> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base epsilon
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base zeta
+          <anchor 320 0> mark @bottom
+          <anchor 330 750> mark @top;
+      pos base eta
+          <anchor 319 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base theta
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base iota
+          <anchor 142 0> mark @bottom
+          <anchor 172 790> mark @top;
+      pos base kappa
+          <anchor 290 20> mark @bottom
+          <anchor 290 750> mark @top;
+      pos base lambda
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base nu
+          <anchor 290 21> mark @bottom
+          <anchor 310 750> mark @top;
+      pos base xi
+          <anchor 322 0> mark @bottom;
+      pos base omicron
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base rho
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base sigmafinal
+          <anchor 302 0> mark @bottom
+          <anchor 312 750> mark @top;
+      pos base sigma
+          <anchor 302 0> mark @bottom
+          <anchor 312 750> mark @top;
+      pos base tau
+          <anchor 326 30> mark @bottom
+          <anchor 329 750> mark @top;
+      pos base upsilon
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base phi
+          <anchor 1025 0> mark @bottom
+          <anchor 1023 750> mark @top;
+      pos base chi
+          <anchor 303 0> mark @bottom
+          <anchor 293 750> mark @top;
+      pos base iotadieresis
+          <anchor 273 0> mark @bottom
+          <anchor 242 790> mark @top;
+      pos base upsilontonos
+          <anchor 476 0> mark @bottom
+          <anchor 466 750> mark @top;
+      pos base Y.ss04
+          <anchor 308 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base y.ss04
+          <anchor 308 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base Ucyr.ss04
+          <anchor 308 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base ucyr.ss04
+          <anchor 308 0> mark @bottom
+          <anchor 319 750> mark @top;
+      pos base Y.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base y.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Ydieresis.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base ydieresis.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Ycircumflex.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base ycircumflex.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Upsilon.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base Upsilondieresis.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base upsilon.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base upsilondieresis.ss05
+          <anchor 316 0> mark @bottom
+          <anchor 306 750> mark @top;
+      pos base u10C13
+          <anchor 303 0> mark @bottom
+          <anchor 293 750> mark @top;
+      pos base u10C3E
+          <anchor 142 0> mark @bottom
+          <anchor 172 790> mark @top;
+      pos base u10C1F
+          <anchor 318 0> mark @bottom
+          <anchor 318 750> mark @top;
+      pos base Epsilon.ss03
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base epsilon.ss03
+          <anchor 357 10> mark @bottom
+          <anchor 307 750> mark @top;
+      pos base Tiwnarmn
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base Oharmn
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base tiwnarmn
+          <anchor 300 0> mark @bottom
+          <anchor 340 750> mark @top;
+      pos base oharmn
+          <anchor 390 0> mark @bottom
+          <anchor 430 750> mark @top;
+      pos base U.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base u.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base Ugrave.ss06
+          <anchor 331 0> mark @bottom;
+      pos base Uacute.ss06
+          <anchor 331 0> mark @bottom;
+      pos base Udieresis.ss06
+          <anchor 331 0> mark @bottom;
+      pos base ugrave.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base uacute.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base udieresis.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base Utilde.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base utilde.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base Umacron.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base umacron.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base Ubreve.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base ubreve.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base Uring.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base uring.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base Uhungarumlaut.ss06
+          <anchor 331 0> mark @bottom;
+      pos base uhungarumlaut.ss06
+          <anchor 331 0> mark @bottom
+          <anchor 338 750> mark @top;
+      pos base Ylongcyr.ss11
+          <anchor 403 707> mark @top;
+      pos base ylongcyr.ss11
+          <anchor 403 707> mark @top;
+      pos base ylongdieresiscyr.ss11
+          <anchor 403 707> mark @top;
+  } markLTR;
+
+  lookup markLTR;
+} mark;
+feature ss09 {
+# Stylistic Set 01–20
+
+  featureNames {
+    name "Alt. Armenian Yiwn";
+  };
+
+#> feature
+  sub Yiwnarmn by Yiwnarmn.ss09;
+  sub yiwnarmn by yiwnarmn.ss09;
+#< feature
+} ss09;
+feature ss10 {
+# Stylistic Set 01–20
+
+  featureNames {
+    name "Alt. Armenian Letters";
+  };
+
+#> feature
+  sub Cheharmn by Cheharmn.ss10;
+  sub Jaarmn by Jaarmn.ss10;
+  sub Jheharmn by Jheharmn.ss10;
+  sub Zaarmn by Zaarmn.ss10;
+  sub cheharmn by cheharmn.ss10;
+  sub jaarmn by jaarmn.ss10;
+  sub jheharmn by jheharmn.ss10;
+  sub zaarmn by zaarmn.ss10;
+#< feature
+} ss10;
+feature ss11 {
+# Stylistic Set 01–20
+
+  featureNames {
+    name "Alt. Cyrillic Ylong";
+  };
+
+#> feature
+  sub Ylongcyr by Ylongcyr.ss11;
+  sub Ylongdieresiscyr by Ylongdieresiscyr.ss11;
+  sub ylongcyr by ylongcyr.ss11;
+  sub ylongdieresiscyr by ylongdieresiscyr.ss11;
+#< feature
+} ss11;
+feature ss12 {
+# Stylistic Set 01–20
+
+  featureNames {
+    name "Old Turkic Punctuation";
+  };
+
+#> feature
+  sub bullet by bullet.ss12;
+  sub colon by colon.ss12;
+  sub periodcentered by periodcentered.ss12;
+#< feature
+} ss12;
+feature ss13 {
+# Stylistic Set 01–20
+
+  featureNames {
+    name "Alt. Georgian Letters 1";
+  };
+
+#> feature
+  sub CharGeor by CharGeor.ss13;
+  sub DonGeor by DonGeor.ss13;
+  sub JhanGeor by JhanGeor.ss13;
+  sub LasGeor by LasGeor.ss13;
+  sub RaeGeor by RaeGeor.ss13;
+  sub charGeor by charGeor.ss13;
+  sub donGeor by donGeor.ss13;
+  sub jhanGeor by jhanGeor.ss13;
+  sub lasGeor by lasGeor.ss13;
+  sub raeGeor by raeGeor.ss13;
+#< feature
+} ss13;
+feature ss14 {
+# Stylistic Set 01–20
+
+  featureNames {
+    name "Alt. Georgian Letters 2";
+  };
+
+#> feature
+  sub JhanGeor by JhanGeor.ss14;
+  sub RaeGeor by RaeGeor.ss14;
+  sub jhanGeor by jhanGeor.ss14;
+  sub raeGeor by raeGeor.ss14;
+#< feature
+} ss14;
+feature ss15 {
+# Stylistic Set 01–20
+
+  featureNames {
+    name "Alt. Georgian Letters 3";
+  };
+
+#> feature
+  sub RaeGeor by RaeGeor.ss15;
+  sub raeGeor by raeGeor.ss15;
+#< feature
+} ss15;

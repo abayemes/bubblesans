@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="f" format="2">
+  <advance width="572"/>
+  <unicode hex="0066"/>
+  <anchor x="307" y="750" name="top"/>
+  <anchor x="307" y="0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="137" y="-11" type="curve" smooth="yes"/>
+      <point x="158" y="-11"/>
+      <point x="164" y="6"/>
+      <point x="164" y="24" type="curve" smooth="yes"/>
+      <point x="164" y="78.5563"/>
+      <point x="164.312" y="133.117"/>
+      <point x="164.762" y="187.698" type="curve" smooth="yes"/>
+      <point x="165.009" y="217.705"/>
+      <point x="165.298" y="247.718"/>
+      <point x="165.6" y="277.74" type="curve"/>
+      <point x="248" y="298"/>
+      <point x="358" y="307"/>
+      <point x="442" y="307" type="curve" smooth="yes"/>
+      <point x="454" y="307"/>
+      <point x="491" y="306"/>
+      <point x="499" y="310" type="curve" smooth="yes"/>
+      <point x="511" y="316"/>
+      <point x="515" y="327"/>
+      <point x="515" y="340" type="curve" smooth="yes"/>
+      <point x="515" y="374"/>
+      <point x="481" y="424"/>
+      <point x="444" y="424" type="curve" smooth="yes"/>
+      <point x="350.84" y="424"/>
+      <point x="258.45" y="415.51"/>
+      <point x="166.85" y="401.91" type="curve"/>
+      <point x="168" y="471"/>
+      <point x="168" y="543"/>
+      <point x="167.95" y="612.24" type="curve"/>
+      <point x="247" y="634"/>
+      <point x="330" y="640"/>
+      <point x="411" y="640" type="curve" smooth="yes"/>
+      <point x="433" y="640"/>
+      <point x="454" y="639"/>
+      <point x="476" y="637" type="curve" smooth="yes"/>
+      <point x="487" y="636"/>
+      <point x="497" y="633"/>
+      <point x="508" y="633" type="curve" smooth="yes"/>
+      <point x="526" y="633"/>
+      <point x="535" y="648"/>
+      <point x="535" y="665" type="curve" smooth="yes"/>
+      <point x="535" y="681"/>
+      <point x="529" y="696"/>
+      <point x="521" y="709" type="curve" smooth="yes"/>
+      <point x="497" y="746"/>
+      <point x="474" y="750"/>
+      <point x="433" y="753" type="curve" smooth="yes"/>
+      <point x="411" y="755"/>
+      <point x="389" y="755"/>
+      <point x="366" y="755" type="curve" smooth="yes"/>
+      <point x="329.727" y="755"/>
+      <point x="285.822" y="753.239"/>
+      <point x="241.47" y="748.851" type="curve" smooth="yes"/>
+      <point x="185.559" y="743.32"/>
+      <point x="128.938" y="733.614"/>
+      <point x="86" y="718" type="curve" smooth="yes"/>
+      <point x="78" y="715"/>
+      <point x="63" y="709"/>
+      <point x="58" y="704" type="curve"/>
+      <point x="51" y="698"/>
+      <point x="49" y="688"/>
+      <point x="49" y="679" type="curve" smooth="yes"/>
+      <point x="49" y="662.29"/>
+      <point x="57.22" y="641.72"/>
+      <point x="69.95" y="625.12" type="curve"/>
+      <point x="70" y="537"/>
+      <point x="70" y="449.006"/>
+      <point x="70" y="360" type="curve" smooth="yes"/>
+      <point x="70" y="296.298"/>
+      <point x="70.2572" y="252.992"/>
+      <point x="70.3217" y="199.607" type="curve" smooth="yes"/>
+      <point x="70.363" y="165.435"/>
+      <point x="70.226" y="132.259"/>
+      <point x="70.0596" y="97.9702" type="curve" smooth="yes"/>
+      <point x="69.8993" y="64.9394"/>
+      <point x="69.8647" y="39.2178"/>
+      <point x="89.5317" y="15.8862" type="curve" smooth="yes"/>
+      <point x="102.557" y="0.433368"/>
+      <point x="119.381" y="-11"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>F</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>F</string>
+  </dict>
+  </lib>
+</glyph>

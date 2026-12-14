@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="chevertcyr" format="2">
+  <advance width="626"/>
+  <unicode hex="04B9"/>
+  <outline>
+    <contour>
+      <point x="232" y="201" type="curve" smooth="yes"/>
+      <point x="243.98" y="201"/>
+      <point x="255.8" y="201.8"/>
+      <point x="267.52" y="203.2" type="curve"/>
+      <point x="270.14" y="170.51"/>
+      <point x="276" y="144"/>
+      <point x="306" y="120" type="curve"/>
+      <point x="315" y="112"/>
+      <point x="327" y="105"/>
+      <point x="340" y="105" type="curve" smooth="yes"/>
+      <point x="358" y="105"/>
+      <point x="367" y="120"/>
+      <point x="367" y="137" type="curve" smooth="yes"/>
+      <point x="367" y="151"/>
+      <point x="365" y="166"/>
+      <point x="364" y="180" type="curve" smooth="yes"/>
+      <point x="363.18" y="194.68"/>
+      <point x="362.52" y="209.36"/>
+      <point x="361.96" y="224.02" type="curve"/>
+      <point x="397.78" y="234.88"/>
+      <point x="433.17" y="249.16"/>
+      <point x="467" y="265" type="curve"/>
+      <point x="467" y="219"/>
+      <point x="468" y="91"/>
+      <point x="478" y="63" type="curve"/>
+      <point x="487" y="35"/>
+      <point x="516" y="-2"/>
+      <point x="548" y="-2" type="curve" smooth="yes"/>
+      <point x="567" y="-2"/>
+      <point x="576" y="14"/>
+      <point x="576" y="31" type="curve" smooth="yes"/>
+      <point x="576" y="56"/>
+      <point x="573" y="81"/>
+      <point x="572" y="106" type="curve" smooth="yes"/>
+      <point x="570" y="156"/>
+      <point x="568" y="206"/>
+      <point x="567" y="256" type="curve" smooth="yes"/>
+      <point x="565" y="361"/>
+      <point x="564" y="466"/>
+      <point x="564" y="571" type="curve" smooth="yes"/>
+      <point x="564" y="594"/>
+      <point x="565" y="676"/>
+      <point x="559" y="695" type="curve" smooth="yes"/>
+      <point x="550" y="724"/>
+      <point x="521" y="762"/>
+      <point x="488" y="762" type="curve" smooth="yes"/>
+      <point x="469" y="762"/>
+      <point x="460" y="746"/>
+      <point x="460" y="729" type="curve" smooth="yes"/>
+      <point x="460" y="674"/>
+      <point x="461" y="619"/>
+      <point x="461" y="564" type="curve" smooth="yes"/>
+      <point x="461" y="516"/>
+      <point x="462" y="467"/>
+      <point x="463" y="419" type="curve"/>
+      <point x="438.28" y="402.27"/>
+      <point x="400.4" y="381.63"/>
+      <point x="358.6" y="363.58" type="curve"/>
+      <point x="357.79" y="397.21"/>
+      <point x="354" y="423"/>
+      <point x="323" y="449" type="curve"/>
+      <point x="313" y="458"/>
+      <point x="300" y="465"/>
+      <point x="287" y="465" type="curve" smooth="yes"/>
+      <point x="269" y="465"/>
+      <point x="260" y="450"/>
+      <point x="260" y="433" type="curve" smooth="yes"/>
+      <point x="260" y="398.85"/>
+      <point x="260.73" y="364.46"/>
+      <point x="261.83" y="330.06" type="curve"/>
+      <point x="224.47" y="320.8"/>
+      <point x="189.43" y="317.31"/>
+      <point x="163" y="324" type="curve"/>
+      <point x="154" y="342"/>
+      <point x="153" y="378"/>
+      <point x="153" y="399" type="curve" smooth="yes"/>
+      <point x="153" y="458"/>
+      <point x="161" y="516"/>
+      <point x="169" y="574" type="curve"/>
+      <point x="172" y="601"/>
+      <point x="179" y="627"/>
+      <point x="179" y="654" type="curve" smooth="yes"/>
+      <point x="179" y="689"/>
+      <point x="143" y="741"/>
+      <point x="105" y="741" type="curve" smooth="yes"/>
+      <point x="94" y="741"/>
+      <point x="86" y="736"/>
+      <point x="81" y="727" type="curve" smooth="yes"/>
+      <point x="75" y="716"/>
+      <point x="74" y="689"/>
+      <point x="72" y="676" type="curve" smooth="yes"/>
+      <point x="62" y="602"/>
+      <point x="51" y="528"/>
+      <point x="51" y="454" type="curve" smooth="yes"/>
+      <point x="51" y="386"/>
+      <point x="61" y="323"/>
+      <point x="103" y="268" type="curve" smooth="yes"/>
+      <point x="133" y="228"/>
+      <point x="176" y="201"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>Ҹ</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>Ҹ</string>
+  </dict>
+  </lib>
+</glyph>

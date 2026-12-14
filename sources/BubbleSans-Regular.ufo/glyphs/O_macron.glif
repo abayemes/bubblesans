@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Omacron" format="2">
+  <advance width="807"/>
+  <unicode hex="014C"/>
+  <anchor x="390" y="0" name="bottom"/>
+  <outline>
+    <component base="O"/>
+    <component base="macron" xOffset="206" yOffset="80"/>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>O</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>O</string>
+  <key>com.fontlab.recipe</key>
+  <string>O+macron</string>
+  </dict>
+  </lib>
+</glyph>

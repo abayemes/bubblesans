@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="jaarmn.ss10" format="2">
+  <advance width="664"/>
+  <outline>
+    <contour>
+      <point x="246.61" y="-59.32" type="curve" smooth="yes"/>
+      <point x="351.985" y="-59.32"/>
+      <point x="422.816" y="15.8995"/>
+      <point x="478.27" y="96.31" type="curve"/>
+      <point x="495.423" y="71.1337"/>
+      <point x="497.163" y="51.4822"/>
+      <point x="508.59" y="25.26" type="curve" smooth="yes"/>
+      <point x="519.15" y="1.03999"/>
+      <point x="544.86" y="-29.57"/>
+      <point x="573.68" y="-29.57" type="curve" smooth="yes"/>
+      <point x="591.72" y="-29.57"/>
+      <point x="600.5" y="-14.34"/>
+      <point x="600.5" y="1.81999" type="curve" smooth="yes"/>
+      <point x="600.5" y="24.78"/>
+      <point x="581.61" y="66.84"/>
+      <point x="570.57" y="87.49" type="curve" smooth="yes"/>
+      <point x="556.29" y="114.22"/>
+      <point x="538.61" y="139.81"/>
+      <point x="518.23" y="163.53" type="curve"/>
+      <point x="561.41" y="248.34"/>
+      <point x="599.14" y="365.88"/>
+      <point x="599.14" y="452.79" type="curve" smooth="yes"/>
+      <point x="599.14" y="496.77"/>
+      <point x="592.94" y="540.98"/>
+      <point x="578.25" y="582.56" type="curve" smooth="yes"/>
+      <point x="543.93" y="679.66"/>
+      <point x="463.27" y="761.64"/>
+      <point x="354.91" y="761.64" type="curve" smooth="yes"/>
+      <point x="251.9" y="761.64"/>
+      <point x="154.16" y="714.77"/>
+      <point x="109.23" y="618.57" type="curve" smooth="yes"/>
+      <point x="102.35" y="603.84"/>
+      <point x="90.8599" y="576.21"/>
+      <point x="90.8599" y="560.26" type="curve" smooth="yes"/>
+      <point x="90.8599" y="526.08"/>
+      <point x="125.38" y="476.22"/>
+      <point x="162.32" y="476.22" type="curve" smooth="yes"/>
+      <point x="188.59" y="476.22"/>
+      <point x="189.79" y="506.37"/>
+      <point x="196.77" y="524.61" type="curve" smooth="yes"/>
+      <point x="227.828" y="605.868"/>
+      <point x="314.983" y="647.01"/>
+      <point x="398.46" y="647.01" type="curve" smooth="yes"/>
+      <point x="485.59" y="647.01"/>
+      <point x="500.24" y="577.72"/>
+      <point x="500.24" y="505.77" type="curve" smooth="yes"/>
+      <point x="500.24" y="442.47"/>
+      <point x="470.79" y="339.36"/>
+      <point x="423.07" y="247.29" type="curve"/>
+      <point x="361.31" y="287.92"/>
+      <point x="289.85" y="312.93"/>
+      <point x="217.5" y="312.93" type="curve" smooth="yes"/>
+      <point x="119.36" y="312.93"/>
+      <point x="37.7599" y="264.04"/>
+      <point x="37.7599" y="157.39" type="curve" smooth="yes"/>
+      <point x="37.7599" y="49.92"/>
+      <point x="137.07" y="-59.32"/>
+    </contour>
+    <contour>
+      <point x="203.8" y="50.69" type="curve" smooth="yes"/>
+      <point x="161.03" y="50.69"/>
+      <point x="125.5" y="69.93"/>
+      <point x="125.5" y="117.1" type="curve" smooth="yes"/>
+      <point x="125.5" y="186.25"/>
+      <point x="197.16" y="212.31"/>
+      <point x="255.63" y="212.31" type="curve" smooth="yes"/>
+      <point x="296.2" y="212.31"/>
+      <point x="341.44" y="199.73"/>
+      <point x="382.14" y="178.34" type="curve"/>
+      <point x="332.13" y="105"/>
+      <point x="270.11" y="50.69"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>Jaarmn.ss10</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>Jaarmn.ss10</string>
+  </dict>
+  </lib>
+</glyph>

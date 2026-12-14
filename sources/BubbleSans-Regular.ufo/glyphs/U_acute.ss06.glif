@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="Uacute.ss06" format="2">
+  <advance width="683"/>
+  <anchor x="331" y="0" name="bottom"/>
+  <outline>
+    <component base="U.ss06"/>
+    <component base="acute" xOffset="189"/>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.metricsLeft</key>
+  <string>U.ss06</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>U.ss06</string>
+  <key>com.fontlab.recipe</key>
+  <string>U.ss06+acute</string>
+  </dict>
+  </lib>
+</glyph>

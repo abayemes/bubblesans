@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="minus" format="2">
+  <advance width="521"/>
+  <unicode hex="2212"/>
+  <outline>
+    <contour>
+      <point x="111" y="293" type="curve" smooth="yes"/>
+      <point x="141" y="293"/>
+      <point x="169.999" y="296.032"/>
+      <point x="200" y="297" type="curve" smooth="yes"/>
+      <point x="231.999" y="298.032"/>
+      <point x="458.91" y="303.146"/>
+      <point x="467" y="308" type="curve" smooth="yes"/>
+      <point x="478.913" y="315.148"/>
+      <point x="484" y="325"/>
+      <point x="484" y="339" type="curve" smooth="yes"/>
+      <point x="484" y="375"/>
+      <point x="448" y="426"/>
+      <point x="410" y="426" type="curve" smooth="yes"/>
+      <point x="373" y="426"/>
+      <point x="62.0896" y="415.854"/>
+      <point x="54" y="411" type="curve" smooth="yes"/>
+      <point x="42.0873" y="403.852"/>
+      <point x="37" y="394"/>
+      <point x="37" y="380" type="curve" smooth="yes"/>
+      <point x="37" y="344"/>
+      <point x="73" y="293"/>
+    </contour>
+  </outline>
+</glyph>

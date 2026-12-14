@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="kabashkcyr" format="2">
+  <advance width="767"/>
+  <unicode hex="04A1"/>
+  <outline>
+    <contour>
+      <point x="260.16" y="-10.93" type="curve" smooth="yes"/>
+      <point x="278.85" y="-10.93"/>
+      <point x="288.02" y="4.67"/>
+      <point x="288.02" y="21.66" type="curve" smooth="yes"/>
+      <point x="288.02" y="56.89"/>
+      <point x="286.31" y="92.08"/>
+      <point x="285.52" y="127.3" type="curve" smooth="yes"/>
+      <point x="284.31" y="182.23"/>
+      <point x="283.27" y="237.15"/>
+      <point x="282.45" y="292.08" type="curve"/>
+      <point x="390.43" y="226.54"/>
+      <point x="496.6" y="156.24"/>
+      <point x="599.7" y="83.39" type="curve" smooth="yes"/>
+      <point x="616.97" y="71.19"/>
+      <point x="662.78" y="32.97"/>
+      <point x="682.07" y="32.97" type="curve" smooth="yes"/>
+      <point x="713.01" y="32.97"/>
+      <point x="724.91" y="67.45"/>
+      <point x="724.91" y="93.27" type="curve" smooth="yes"/>
+      <point x="724.91" y="114.9"/>
+      <point x="716.89" y="136.85"/>
+      <point x="701.98" y="152.62" type="curve" smooth="yes"/>
+      <point x="680.92" y="174.87"/>
+      <point x="633.04" y="202.82"/>
+      <point x="606.16" y="221.3" type="curve" smooth="yes"/>
+      <point x="531.63" y="272.57"/>
+      <point x="455.97" y="322"/>
+      <point x="379.94" y="370.99" type="curve"/>
+      <point x="479.35" y="439.78"/>
+      <point x="569.12" y="519.45"/>
+      <point x="650.45" y="610.03" type="curve" smooth="yes"/>
+      <point x="664.05" y="625.19"/>
+      <point x="691.36" y="650.22"/>
+      <point x="691.36" y="671.7" type="curve" smooth="yes"/>
+      <point x="691.36" y="703.26"/>
+      <point x="659.49" y="749.27"/>
+      <point x="625.39" y="749.27" type="curve" smooth="yes"/>
+      <point x="605.75" y="749.27"/>
+      <point x="587.41" y="717.15"/>
+      <point x="575.58" y="703.36" type="curve" smooth="yes"/>
+      <point x="491.87" y="605.73"/>
+      <point x="388.72" y="518.27"/>
+      <point x="280.68" y="448.31" type="curve"/>
+      <point x="280.227" y="505.359"/>
+      <point x="280.349" y="562.403"/>
+      <point x="280.08" y="619.45" type="curve" smooth="yes"/>
+      <point x="280.13" y="638.61"/>
+      <point x="279.74" y="664.02"/>
+      <point x="276" y="676" type="curve" smooth="yes"/>
+      <point x="267.601" y="705.397"/>
+      <point x="237.206" y="743"/>
+      <point x="204" y="743" type="curve" smooth="yes"/>
+      <point x="179" y="743"/>
+      <point x="59.1349" y="732.789"/>
+      <point x="42" y="722" type="curve" smooth="yes"/>
+      <point x="32.1313" y="715.786"/>
+      <point x="30" y="706"/>
+      <point x="30" y="695" type="curve" smooth="yes"/>
+      <point x="30" y="661"/>
+      <point x="64" y="611"/>
+      <point x="101" y="611" type="curve" smooth="yes"/>
+      <point x="127" y="611"/>
+      <point x="153" y="619"/>
+      <point x="177.21" y="621.96" type="curve"/>
+      <point x="177.92" y="493.1"/>
+      <point x="180.05" y="364.24"/>
+      <point x="182.37" y="235.39" type="curve" smooth="yes"/>
+      <point x="183" y="200.05"/>
+      <point x="181.29" y="79.31"/>
+      <point x="189.68" y="53.84" type="curve" smooth="yes"/>
+      <point x="198.9" y="25.81"/>
+      <point x="227.94" y="-10.93"/>
+    </contour>
+  </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.metricsLeft</key>
+  <string>Ҡ</string>
+  <key>com.fontlab.metricsRight</key>
+  <string>Ҡ</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>e1899890e4c44d641b609502ff24e84ac2c841622a9cecfd84200c4f3790b11e78ba871a42ab06e262dac03811b5622cd5eed78db67846f9a7c8c24fc6c5cc7f</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>vstem 182 91</string>
+          <string>vstem 742 116</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
+  </dict>
+  </lib>
+</glyph>
