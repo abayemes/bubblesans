@@ -4,4 +4,4 @@ Bubble Sans 1.001 - 23.06.2025 - Fix kerning mistakes, Fix "Й, Ў, Ë" letters,
 
 Bubble Sans 1.01 - 25.09.2025 - Add Greek, Add Armenian, Add Old Turkic, Add Stylistic Sets, New Symbols, Fix kerning mistakes
 
-Bubble Sans 1.100 - 13.12.2026 - Add Georgian, Add combining accents, Fix vertical metrics, Set fsType to 0, Remove DSIG, Add hinting, Prepare for Google Fonts
+Bubble Sans 1.100 - 14.12.2026 - Add Georgian (Mkhedruli and Mtavruli), Add combining accents (U+0300-U+0328), Enlarge heart and star symbols, Fix some letters and other mistakes, Fix mark positioning, Fix vertical metrics, Set fsType to 0, Remove DSIG, Add hinting, Flatten nested components in TTF, Prepare for Google Fonts
